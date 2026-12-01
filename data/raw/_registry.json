@@ -1,6 +1,6 @@
 {
-  "updated_utc": "2026-11-28T21:59:35+00:00",
-  "run_date": "2026-11-28",
+  "updated_utc": "2026-12-01T05:22:45+00:00",
+  "run_date": "2026-11-30",
   "discovered": {
     "13937": {
       "slug": "wednesday-pharaohs-lc",
@@ -46,6 +46,14 @@
       "name": "Tuesday \"Zoosters Laggers\" No Limit LC",
       "predecessor": 13986,
       "since": "2026-10-31"
+    },
+    "14659": {
+      "slug": "monday-broomfield-westminster-laggers-lc",
+      "status": "active",
+      "weekday": "Monday",
+      "name": "Monday \"Broomfield Westminster Laggers\" No Limit LC",
+      "predecessor": 13881,
+      "since": "2026-11-30"
     }
   },
   "unknown": {
