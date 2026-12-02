@@ -1,6 +1,6 @@
 {
-  "updated_utc": "2026-12-01T06:31:06+00:00",
-  "run_date": "2026-11-30",
+  "updated_utc": "2026-12-02T13:56:04+00:00",
+  "run_date": "2026-12-02",
   "divisions": {
     "13205": {
       "reason": "scrape-incomplete",
@@ -71,11 +71,8 @@
       "since": "2026-11-03"
     },
     "14659": {
-      "reason": "pending-makeups",
-      "since": "2026-11-30",
-      "rounds": [
-        1
-      ]
+      "reason": "scrape-incomplete",
+      "since": "2026-11-30"
     }
   }
 }

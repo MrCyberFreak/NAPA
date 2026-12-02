@@ -1,12 +1,16 @@
 {
-  "updated_utc": "2026-12-01T06:30:35+00:00",
+  "updated_utc": "2026-12-02T13:55:38+00:00",
   "mode": "scheduled-all",
-  "run_date": "2026-11-30",
+  "run_date": "2026-12-02",
   "due": [
-    13711
+    13985,
+    13986,
+    13299,
+    13298,
+    14538,
+    14567
   ],
   "carryover": [
-    13077,
     13205,
     13298,
     13299,
@@ -19,15 +23,14 @@
     13937,
     13985,
     13986,
-    14022,
     14050,
     14064,
     14538,
     14542,
-    14567
+    14567,
+    14659
   ],
   "backfilled": [
-    13077,
     13205,
     13298,
     13299,
@@ -40,7 +43,6 @@
     13937,
     13985,
     13986,
-    14022,
     14050,
     14064,
     14538,
@@ -69,13 +71,13 @@
     "14022": {
       "captured": [
         "division",
+        "flex",
+        "roster_grid",
         "scratch"
       ],
       "unchanged": [
-        "flex",
         "leaderboard",
         "live_scores",
-        "roster_grid",
         "schedule"
       ]
     },
@@ -144,15 +146,7 @@
       "unchanged": []
     },
     "14659": {
-      "captured": [
-        "division",
-        "flex",
-        "leaderboard",
-        "live_scores",
-        "roster_grid",
-        "schedule",
-        "scratch"
-      ],
+      "captured": [],
       "unchanged": []
     }
   }
