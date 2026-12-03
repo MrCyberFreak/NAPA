@@ -1,7 +1,14 @@
 {
-  "updated_utc": "2026-12-02T12:48:55+00:00",
-  "run_date": "2026-12-02",
+  "updated_utc": "2026-12-03T17:04:16+00:00",
+  "run_date": "2026-12-03",
   "discovered": {
+    "13881": {
+      "slug": "monday-broomfield-westminster-laggers-lc",
+      "status": "rolled",
+      "weekday": "Monday",
+      "successor": 14659,
+      "rolled_on": "2026-12-03"
+    },
     "13937": {
       "slug": "wednesday-pharaohs-lc",
       "status": "rolled",

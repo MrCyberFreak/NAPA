@@ -1,14 +1,11 @@
 {
-  "updated_utc": "2026-12-02T13:55:38+00:00",
+  "updated_utc": "2026-12-03T18:11:10+00:00",
   "mode": "scheduled-all",
-  "run_date": "2026-12-02",
+  "run_date": "2026-12-03",
   "due": [
-    13985,
-    13986,
-    13299,
-    13298,
-    14538,
-    14567
+    14022,
+    13937,
+    14542
   ],
   "carryover": [
     13205,
@@ -43,6 +40,7 @@
     13937,
     13985,
     13986,
+    14022,
     14050,
     14064,
     14538,
@@ -55,12 +53,12 @@
       "captured": [
         "division",
         "flex",
-        "roster_grid",
         "scratch"
       ],
       "unchanged": [
         "leaderboard",
         "live_scores",
+        "roster_grid",
         "schedule"
       ]
     },
