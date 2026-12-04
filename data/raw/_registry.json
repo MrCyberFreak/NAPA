@@ -1,6 +1,6 @@
 {
-  "updated_utc": "2026-12-03T17:04:16+00:00",
-  "run_date": "2026-12-03",
+  "updated_utc": "2026-12-04T22:17:12+00:00",
+  "run_date": "2026-12-04",
   "discovered": {
     "13881": {
       "slug": "monday-broomfield-westminster-laggers-lc",
@@ -61,6 +61,22 @@
       "name": "Monday \"Broomfield Westminster Laggers\" No Limit LC",
       "predecessor": 13881,
       "since": "2026-11-30"
+    },
+    "14673": {
+      "slug": "friday-piazza-friday-dp-8ball",
+      "status": "active",
+      "weekday": "Friday",
+      "name": "Friday \"Piazza Friday DP\" No Limit 8ball",
+      "predecessor": 13722,
+      "since": "2026-12-04"
+    },
+    "14674": {
+      "slug": "friday-piazza-friday-dp-lc",
+      "status": "active",
+      "weekday": "Friday",
+      "name": "Friday \"Piazza Friday DP\" Teams No Limit LC",
+      "predecessor": 13723,
+      "since": "2026-12-04"
     }
   },
   "unknown": {

@@ -1,6 +1,6 @@
 {
-  "updated_utc": "2026-12-03T18:11:53+00:00",
-  "run_date": "2026-12-03",
+  "updated_utc": "2026-12-04T23:40:57+00:00",
+  "run_date": "2026-12-04",
   "divisions": {
     "13205": {
       "reason": "scrape-incomplete",
@@ -13,10 +13,6 @@
     "13299": {
       "reason": "scrape-incomplete",
       "since": "2026-11-18"
-    },
-    "13711": {
-      "reason": "scrape-incomplete",
-      "since": "2026-11-22"
     },
     "13722": {
       "reason": "scrape-incomplete",
@@ -73,6 +69,17 @@
     "14659": {
       "reason": "scrape-incomplete",
       "since": "2026-11-30"
+    },
+    "14673": {
+      "reason": "scrape-incomplete",
+      "since": "2026-12-04"
+    },
+    "14674": {
+      "reason": "pending-makeups",
+      "since": "2026-12-04",
+      "rounds": [
+        1
+      ]
     }
   }
 }
