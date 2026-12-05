@@ -1,16 +1,19 @@
 {
-  "updated_utc": "2026-12-04T23:40:05+00:00",
+  "updated_utc": "2026-12-05T23:29:28+00:00",
   "mode": "scheduled-all",
-  "run_date": "2026-12-04",
+  "run_date": "2026-12-05",
   "due": [
-    13077,
-    14050
+    13744,
+    13723,
+    13743,
+    13722,
+    14673,
+    14674
   ],
   "carryover": [
     13205,
     13298,
     13299,
-    13711,
     13722,
     13723,
     13743,
@@ -24,14 +27,14 @@
     14538,
     14542,
     14567,
-    14659
+    14659,
+    14673,
+    14674
   ],
   "backfilled": [
-    13077,
     13205,
     13298,
     13299,
-    13711,
     13722,
     13723,
     13743,
@@ -51,17 +54,8 @@
   ],
   "divisions": {
     "13077": {
-      "captured": [
-        "division",
-        "flex",
-        "roster_grid",
-        "scratch"
-      ],
-      "unchanged": [
-        "leaderboard",
-        "live_scores",
-        "schedule"
-      ]
+      "captured": [],
+      "unchanged": []
     },
     "13985": {
       "captured": [],
@@ -69,13 +63,13 @@
     },
     "14022": {
       "captured": [
-        "division",
-        "flex",
-        "roster_grid"
+        "division"
       ],
       "unchanged": [
+        "flex",
         "leaderboard",
         "live_scores",
+        "roster_grid",
         "schedule",
         "scratch"
       ]
@@ -93,17 +87,8 @@
       "unchanged": []
     },
     "13711": {
-      "captured": [
-        "division",
-        "flex",
-        "live_scores",
-        "roster_grid",
-        "schedule",
-        "scratch"
-      ],
-      "unchanged": [
-        "leaderboard"
-      ]
+      "captured": [],
+      "unchanged": []
     },
     "13299": {
       "captured": [],
@@ -142,8 +127,17 @@
       "unchanged": []
     },
     "14538": {
-      "captured": [],
-      "unchanged": []
+      "captured": [
+        "division",
+        "flex",
+        "live_scores",
+        "roster_grid",
+        "schedule",
+        "scratch"
+      ],
+      "unchanged": [
+        "leaderboard"
+      ]
     },
     "14542": {
       "captured": [],
@@ -162,15 +156,7 @@
       "unchanged": []
     },
     "14674": {
-      "captured": [
-        "division",
-        "flex",
-        "leaderboard",
-        "live_scores",
-        "roster_grid",
-        "schedule",
-        "scratch"
-      ],
+      "captured": [],
       "unchanged": []
     }
   }

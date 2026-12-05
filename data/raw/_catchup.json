@@ -1,7 +1,11 @@
 {
-  "updated_utc": "2026-12-04T23:40:57+00:00",
-  "run_date": "2026-12-04",
+  "updated_utc": "2026-12-05T23:30:03+00:00",
+  "run_date": "2026-12-05",
   "divisions": {
+    "13077": {
+      "reason": "scrape-incomplete",
+      "since": "2026-12-05"
+    },
     "13205": {
       "reason": "scrape-incomplete",
       "since": "2026-11-18"
@@ -13,6 +17,10 @@
     "13299": {
       "reason": "scrape-incomplete",
       "since": "2026-11-18"
+    },
+    "13711": {
+      "reason": "scrape-incomplete",
+      "since": "2026-12-05"
     },
     "13722": {
       "reason": "scrape-incomplete",
@@ -55,8 +63,13 @@
       "since": "2026-07-20"
     },
     "14538": {
-      "reason": "scrape-incomplete",
-      "since": "2026-10-20"
+      "reason": "pending-makeups",
+      "since": "2026-10-20",
+      "rounds": [
+        1,
+        2,
+        3
+      ]
     },
     "14542": {
       "reason": "scrape-incomplete",
@@ -75,11 +88,8 @@
       "since": "2026-12-04"
     },
     "14674": {
-      "reason": "pending-makeups",
-      "since": "2026-12-04",
-      "rounds": [
-        1
-      ]
+      "reason": "scrape-incomplete",
+      "since": "2026-12-04"
     }
   }
 }
