@@ -1,19 +1,14 @@
 {
-  "updated_utc": "2026-12-05T23:29:28+00:00",
+  "updated_utc": "2026-12-06T23:36:45+00:00",
   "mode": "scheduled-all",
-  "run_date": "2026-12-05",
-  "due": [
-    13744,
-    13723,
-    13743,
-    13722,
-    14673,
-    14674
-  ],
+  "run_date": "2026-12-06",
+  "due": [],
   "carryover": [
+    13077,
     13205,
     13298,
     13299,
+    13711,
     13722,
     13723,
     13743,
@@ -32,9 +27,11 @@
     14674
   ],
   "backfilled": [
+    13077,
     13205,
     13298,
     13299,
+    13711,
     13722,
     13723,
     13743,
@@ -54,8 +51,17 @@
   ],
   "divisions": {
     "13077": {
-      "captured": [],
-      "unchanged": []
+      "captured": [
+        "division",
+        "flex",
+        "roster_grid",
+        "scratch"
+      ],
+      "unchanged": [
+        "leaderboard",
+        "live_scores",
+        "schedule"
+      ]
     },
     "13985": {
       "captured": [],
@@ -63,15 +69,15 @@
     },
     "14022": {
       "captured": [
-        "division"
+        "division",
+        "scratch"
       ],
       "unchanged": [
         "flex",
         "leaderboard",
         "live_scores",
         "roster_grid",
-        "schedule",
-        "scratch"
+        "schedule"
       ]
     },
     "13986": {
@@ -127,6 +133,10 @@
       "unchanged": []
     },
     "14538": {
+      "captured": [],
+      "unchanged": []
+    },
+    "14542": {
       "captured": [
         "division",
         "flex",
@@ -138,10 +148,6 @@
       "unchanged": [
         "leaderboard"
       ]
-    },
-    "14542": {
-      "captured": [],
-      "unchanged": []
     },
     "14567": {
       "captured": [],
