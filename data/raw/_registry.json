@@ -1,7 +1,21 @@
 {
-  "updated_utc": "2026-12-09T01:06:57+00:00",
-  "run_date": "2026-12-08",
+  "updated_utc": "2026-12-10T05:25:23+00:00",
+  "run_date": "2026-12-09",
   "discovered": {
+    "13722": {
+      "slug": "friday-piazza-friday-dp-8ball",
+      "status": "rolled",
+      "weekday": "Friday",
+      "successor": 14673,
+      "rolled_on": "2026-12-09"
+    },
+    "13723": {
+      "slug": "friday-piazza-friday-dp-lc",
+      "status": "rolled",
+      "weekday": "Friday",
+      "successor": 14674,
+      "rolled_on": "2026-12-09"
+    },
     "13881": {
       "slug": "monday-broomfield-westminster-laggers-lc",
       "status": "rolled",
