@@ -1,25 +1,19 @@
 {
-  "updated_utc": "2026-12-10T06:52:32+00:00",
+  "updated_utc": "2026-12-11T08:50:54+00:00",
   "mode": "scheduled-all",
-  "run_date": "2026-12-09",
+  "run_date": "2026-12-11",
   "due": [
-    13985,
-    13986,
-    13299,
-    13298,
-    14538,
-    14567
+    13077,
+    14050
   ],
   "carryover": [
     13205,
     13298,
     13299,
-    13711,
     13722,
     13723,
     13743,
     13744,
-    13881,
     13937,
     13985,
     13986,
@@ -33,15 +27,14 @@
     14674
   ],
   "backfilled": [
+    13077,
     13205,
     13298,
     13299,
-    13711,
     13722,
     13723,
     13743,
     13744,
-    13881,
     13937,
     13985,
     13986,
@@ -94,28 +87,19 @@
       "unchanged": []
     },
     "13881": {
-      "captured": [
-        "division",
-        "flex",
-        "roster_grid",
-        "scratch"
-      ],
-      "unchanged": [
-        "leaderboard",
-        "live_scores",
-        "schedule"
-      ]
+      "captured": [],
+      "unchanged": []
     },
     "13711": {
       "captured": [
         "division",
-        "flex",
-        "roster_grid",
         "scratch"
       ],
       "unchanged": [
+        "flex",
         "leaderboard",
         "live_scores",
+        "roster_grid",
         "schedule"
       ]
     },
@@ -152,34 +136,16 @@
       "unchanged": []
     },
     "14064": {
-      "captured": [
-        "division",
-        "flex",
-        "live_scores",
-        "roster_grid",
-        "schedule",
-        "scratch"
-      ],
-      "unchanged": [
-        "leaderboard"
-      ]
+      "captured": [],
+      "unchanged": []
     },
     "14538": {
       "captured": [],
       "unchanged": []
     },
     "14542": {
-      "captured": [
-        "division",
-        "live_scores",
-        "roster_grid",
-        "scratch"
-      ],
-      "unchanged": [
-        "flex",
-        "leaderboard",
-        "schedule"
-      ]
+      "captured": [],
+      "unchanged": []
     },
     "14567": {
       "captured": [],
