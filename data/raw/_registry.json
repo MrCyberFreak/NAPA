@@ -1,6 +1,6 @@
 {
-  "updated_utc": "2026-12-11T07:25:15+00:00",
-  "run_date": "2026-12-11",
+  "updated_utc": "2026-12-13T05:47:37+00:00",
+  "run_date": "2026-12-12",
   "discovered": {
     "13722": {
       "slug": "friday-piazza-friday-dp-8ball",
@@ -128,6 +128,11 @@
       "slug": "wednesday-paradise-wednesday-lc",
       "name": "Wednesday \"Paradise Wednesday\" No Limit LC",
       "first_seen": "2026-09-30"
+    },
+    "14698": {
+      "slug": "sunday-sunday-laggers-lc",
+      "name": "Sunday \"Sunday Laggers\" No Limit LC",
+      "first_seen": "2026-12-12"
     }
   }
 }
