@@ -1,57 +1,433 @@
-<!DOCTYPE html><html lang="en"><head>
+<html lang="en"><head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <meta name="google-site-verification" content="zOdhWUXW7rHW00rvhjMUI636TfPs7T9OMZ0whgmYhTk">
 <meta name="facebook-domain-verification" content="m7hkhpkk3qoxjimfy3luxsrs977wym">
 <meta name="description" content="Home of the NAPA Pool League, the Poolshooters Tour, CueSpeed and Billiard Life.">
-
 <!-- Open Graph -->
 <meta property="og:title" content="NAPA - North American Poolshooters Association">
 <meta property="og:description" content="Home of the NAPA Pool League, the Poolshooters Tour, CueSpeed and Billiard Life.">
 <meta property="og:type" content="website">
 <meta property="og:url" content="https://poolshooters.com/">
 <meta property="og:image" content="https://poolshooters.com/images/poolshooters.png">
-
 <!-- Twitter -->
 <meta name="twitter:card" content="summary_large_image">
 <meta name="twitter:title" content="NAPA - North American Poolshooters Association">
 <meta name="twitter:description" content="Home of the NAPA Pool League, the Poolshooters Tour, CueSpeed and Billiard Life.">
 <meta name="twitter:image" content="https://poolshooters.com/images/poolshooters.png">
-
-<link rel="icon" href="/logo.ico" type="image/x-icon">
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.min.js"></script>
+<link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet">
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/4.7.0/css/font-awesome.min.css">
+<link rel="icon" href="https://poolshooters.com/logo.ico" type="image/x-icon">
 <title>NAPA - North American Poolshooters Association</title>
-    <!-- Bootstrap core CSS -->
 
-<link href="../vendor/bootstrap/css/bootstrap.min.css" rel="stylesheet">
-<style type="text/css">
-.navy-background {background-color:#002664;}
-.white {color:#ffffff;}
-.vipresponsive {
-  max-width: 100%;
-  height: auto;
+<style>
+:root {
+  --navy: #002664;
+  --red: #c41e3a;
+  --green: #2e8b57;
+  --light: #f8f9fa;
+  --dark: #1a1a1a;
+  --gray: #6c757d;
 }
-.navbar-brand, .nav > li > a {
-  padding: 1px 1px;
+a {
+  color: var(--red);           /* Change this to whatever color you want */
+  text-decoration: none;       /* none | underline | overline | line-through */
+  transition: color 0.2s ease;
+}
+* { box-sizing: border-box; margin: 0; padding: 0; }
+body {
+  font-family: system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+  line-height: 1.6;
+  color: var(--dark);
+  background: #fff;
+}
+.container { max-width: 1100px; margin: 0 auto; padding: 0 20px; }
+header {
+  background: var(--navy);
+  color: white;
+  padding: 14px 0;
+  position: sticky;
+  top: 0;
+  z-index: 100;
+}
+.newsletter_container { max-width: 1100px; margin: 0 auto; padding: 0 40px; }
+header {
+  background: var(--navy);
+  color: white;
+  padding: 14px 0;
+  position: sticky;
+  top: 0;
+  z-index: 100;
+}
+.header-inner {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  position: relative;
+}
+.logo {
+  font-weight: 700;
+  font-size: 1.4rem;
 }
 
-.btn-circle.btn-xl {
-    width: 200px;
-    height: 70px;
-    padding: 10px 16px;
-    border-radius: 35px;
-    font-size: 24px;
-    line-height: 1.33;
-}
+/*.logo span { color: #e74c3c; }*/
 
-.btn-circle {
-    width: 200px;
-    height: 30px;
-    padding: 6px 0px;
-    border-radius: 15px;
+.logo span { color: #ffd700; }
+ 
+
+.logo a {
+  color: white;	
+  text-decoration: none;       /* none | underline | overline | line-through */
+}
+.btn-custom-red {
+  background-color: #BB133A;
+  border-color: #BB133A;
+  color: white;
+}
+.btn-custom-red:hover,
+.btn-custom-red:focus,
+.btn-custom-red:active {
+  background-color: #BB133A;
+  border-color: #BB133A;
+  color: white;
+}
+/* Hamburger button */
+.hamburger {
+  display: none;
+  background: none;
+  border: none;
+  cursor: pointer;
+  padding: 8px;
+  z-index: 101;
+}
+.hamburger span {
+  display: block;
+  width: 25px;
+  height: 3px;
+  background: white;
+  margin: 5px 0;
+  transition: all 0.3s ease;
+  border-radius: 2px;
+}
+.hamburger.active span:nth-child(1) {
+  transform: rotate(45deg) translate(6px, 6px);
+}
+.hamburger.active span:nth-child(2) {
+  opacity: 0;
+}
+.hamburger.active span:nth-child(3) {
+  transform: rotate(-45deg) translate(7px, -7px);
+}
+  .play-formats {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(180px, 1fr));
+    gap: 16px;
+    max-width: 900px;
+    margin: 0 auto;
+  }
+  .play-format-card {
+    background: var(--light);
+    padding: 24px 16px;
+    border-radius: 12px;
     text-align: center;
-    font-size: 12px;
-    line-height: 1.42857;
-}	           
+    border: 1px solid #eee;
+  }
+  .play-format-card a {
+  color: green;
+  text-decoration: none;
+  }
+  
+   .league-card {
+    background: var(--light);
+    padding: 24px 16px;
+    border-radius: 12px;
+    text-align: center;
+    border: 1px solid #eee;
+  } 
+  .league-card a {
+  color: #BB133E;
+  text-decoration: none;
+  }  
+  .top-formats {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(180px, 1fr));
+    gap: 16px;
+    max-width: 900px;
+    margin: 0 auto;
+  }
+   .top-card {
+    background: #BB133E;
+    padding: 24px 16px;
+    border-radius: 12px;
+    text-align: center;
+    border: 1px solid #eee;
+  } 
+  .top-card a {
+  color: #FFFFFF;
+  text-decoration: none;
+  }  
+  
+nav a {
+  color: white;
+  text-decoration: none;
+  margin-left: 22px;
+  font-weight: 500;
+  font-size: 0.95rem;
+}
+nav a:hover { opacity: 0.8; }
+
+/* Search bar under header */
+.search-bar {
+  background: #f1f3f5;
+  border-bottom: 1px solid #e0e0e0;
+  padding: 14px 0;
+}
+.search-inner {
+  display: flex;
+  gap: 16px;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: center;
+}
+.search-form {
+  display: flex;
+  align-items: center;
+  background: white;
+  border-radius: 8px;
+  overflow: hidden;
+  border: 1px solid #ddd;
+  flex: 1;
+  min-width: 240px;
+  max-width: 420px;
+}
+.search-form input {
+  flex: 1;
+  border: none;
+  padding: 12px 14px;
+  font-size: 0.95rem;
+  outline: none;
+}
+.search-form button {
+  background: var(--navy);
+  color: white;
+  border: none;
+  padding: 12px 18px;
+  cursor: pointer;
+  font-weight: 600;
+  font-size: 0.9rem;
+}
+.search-form button:hover {
+  background: #003d99;
+}
+.search-label {
+  font-size: 0.75rem;
+  color: var(--gray);
+  font-weight: 600;
+  text-transform: uppercase;
+  letter-spacing: 0.5px;
+  margin-bottom: 4px;
+  display: block;
+}
+.search-group {
+  display: flex;
+  flex-direction: column;
+  flex: 1;
+  min-width: 240px;
+  max-width: 420px;
+}
+
+.hero {
+  background: linear-gradient(135deg, var(--navy) 0%, #003d99 100%);
+  color: white;
+  padding: 90px 0 70px;
+  text-align: center;
+}
+.hero h1 {
+  font-size: 2.8rem;
+  font-weight: 800;
+  line-height: 1.2;
+  margin-bottom: 12px;
+}
+.player-count {
+  font-size: 1.6rem;
+  font-weight: 600;
+  margin: 20px 0 36px;
+  opacity: 0.95;
+}
+.player-count strong {
+  color: #ffd700;
+  font-size: 2rem;
+}
+.cta-group {
+  display: flex;
+  gap: 16px;
+  justify-content: center;
+  flex-wrap: wrap;
+}
+.btn-primary {
+  background: var(--red);
+  color: white;
+  padding: 14px 32px;
+  border-radius: 8px;
+  text-decoration: none;
+  font-weight: 700;
+  font-size: 1.05rem;
+  display: inline-block;
+}
+.btn-secondary {
+  background: transparent;
+  color: white;
+  padding: 14px 32px;
+  border-radius: 8px;
+  text-decoration: none;
+  font-weight: 600;
+  font-size: 1.05rem;
+  border: 2px solid white;
+  display: inline-block;
+}
+section { padding: 70px 0; }
+h2 {
+  font-size: 2.1rem;
+  text-align: center;
+  margin-bottom: 10px;
+  color: var(--navy);
+}
+.section-sub {
+  text-align: center;
+  color: var(--gray);
+  max-width: 620px;
+  margin: 0 auto 40px;
+  font-size: 1.05rem;
+}
+.gear-section,
+.announcement-section {
+  padding-top: 10px;
+  padding-bottom: 60px;
+}
+.links-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+  gap: 20px;
+}
+.link-card {
+  background: var(--light);
+  padding: 20px 16px;
+  border-radius: 12px;
+  text-align: center;
+  text-decoration: none;
+  color: var(--dark);
+  transition: transform 0.15s, box-shadow 0.15s;
+  border: 1px solid #eee;
+}
+.link-card:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 8px 20px rgba(0,0,0,0.08);
+}
+.link-card img {
+  width: 100%;
+  max-width: 300px;
+  height: 200px;
+  object-fit: contain;
+  margin-bottom: 14px;
+  mix-blend-mode: multiply;
+}
+.link-card h3 {
+  color: var(--navy);
+  margin-bottom: 6px;
+  font-size: 1.1rem;
+}
+.link-card p { color: var(--gray); font-size: 0.88rem; }
+/*.gear-section { background: #f8f9fa; }*/
+footer {
+  background: #002664;
+  color: #fff;
+  text-align: center;
+  padding: 30px 0;
+  font-size: 0.9rem;
+}
+footer a { color: #fff; text-decoration: none; }
+
+@media (max-width: 700px) {
+  .hero h1 { font-size: 2rem; }
+  .hero { padding: 60px 0 50px; }
+  section { padding: 50px 0; }
+
+  .hamburger { display: block; }
+
+  nav {
+    display: none;
+    position: absolute;
+    top: 100%;
+    left: 0;
+    right: 0;
+    background: var(--navy);
+    flex-direction: column;
+    padding: 10px 0 20px;
+    box-shadow: 0 8px 16px rgba(0,0,0,0.2);
+  }
+  nav.open {
+    display: flex;
+  }
+  nav a {
+    margin: 0;
+    padding: 14px 24px;
+    font-size: 1.05rem;
+    border-bottom: 1px solid rgba(255,255,255,0.08);
+  }
+  nav a:last-child {
+    border-bottom: none;
+  }
+
+  .search-inner {
+    flex-direction: column;
+    align-items: stretch;
+  }
+  .search-group, .search-form {
+    max-width: none;
+  }
+}
+</style>
+
+<style>
+.team-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+  gap: 28px;
+  margin-top: 20px;
+}
+.team-card {
+  background: var(--light);
+  border-radius: 16px;
+  padding: 28px 20px;
+  text-align: center;
+  border: 1px solid #eee;
+  transition: transform 0.2s, box-shadow 0.2s;
+}
+.team-card:hover {
+  transform: translateY(-6px);
+  box-shadow: 0 12px 28px rgba(0,38,100,0.12);
+}
+.silhouette {
+  width: 140px;
+  height: 180px;
+  margin: 0 auto 18px;
+  border-radius: 12px;
+  overflow: hidden;
+  background: #fff;
+}
+.silhouette img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: center top;
+}
+.team-card h3 { color: var(--navy); font-size: 1.25rem; margin-bottom: 4px; }
+.team-card .title { color: var(--red); font-weight: 600; font-size: 0.95rem; margin-bottom: 12px; }
+.team-card p { color: var(--gray); font-size: 0.92rem; line-height: 1.5; }
+
+
+/*  BEGIN EVENTS PAGE CODE */
 
 
 .timeline {
@@ -405,140 +781,93 @@
     border-radius: 8px;
 }
 
-@media (min-width:1920px) {
-    .playersandgrowing {
-        font-size: 25px;
-    }
-}
-@media (min-width:1024px) {
-    .playersandgrowing {
-        font-size: 25px;
-    }
-}
-@media (min-width:768px) {
-    .playersandgrowing {
-        font-size: 25px;
-    }
-}
+</style>
 
-	</style>
-	<!-- Custom styles for this template -->
-    <link href="css/4-col-portfolio.css" rel="stylesheet">
-  </head>
+</head>
+<body>
 
-  <body>
-    <!-- Navigation -->
-    <nav class="navbar navbar-expand-lg navbar-dark bg-dark fixed-top">
-      <div class="container">
-        <!-- <a class="navbar-brand" href="/">N.A. Poolshooters Assoc.</a> -->
-        <a class="navbar-brand" href="/">NAPA</a> 
-        <button class="navbar-toggler" type="button" data-toggle="collapse" data-target="#navbarResponsive" aria-controls="navbarResponsive" aria-expanded="false" aria-label="Toggle navigation">
-          <span class="navbar-toggler-icon"></span>
-        </button>
-        <div class="collapse navbar-collapse" id="navbarResponsive">
-          <ul class="navbar-nav ml-auto">
-<!--
-<li class="nav-item active">
-  <a class="nav-link" href="https://www.napaleagues.com/">Home
-	<span class="sr-only">(current)</span>
-  </a>
-</li>
--->			
-<li class="nav-item">
-<!--
-  <form class="form-inline" method="post" action='searchBox.php'>
 
-  <input type="text" name="playerSearch" value="" class="form-control" id="search_text" placeholder="Player Last Name" tabindex="0" size="13" required>
-<input type="hidden" name="submitted" value="Y">
-<script language="javascript">document.getElementById("search_text").focus(); </script>
-</form>
--->
-            </li>
-            <li class="nav-item">
-              <a class="nav-link" href="/">Home</a>
-            </li>
-            <li class="nav-item">
-              <a class="nav-link" href="/brackets.php">Brackets</a>
-            </li>
-            <li class="nav-item">
-              <a class="nav-link" href="https://scores.playpool.io/" target="_blank">NAPA Play</a>
-            </li>
-            <li class="nav-item">
-              <a class="nav-link" href="https://naparaces.com" target="_blank">Race Calc</a>
-            </li>
-            <li class="nav-item">
-              <a class="nav-link" href="https://cuespeed.io" target="_blank">CueSpeed</a>
-            </li>
-            <li class="nav-item">
-              <a class="nav-link" href="https://billiardlife.com/" target="_blank">Gear</a>
-            </li>
 
-			<li class="nav-item">
-              <a class="nav-link" href="https://poolhub.live/" target="_blank">PoolHub</a>
-            </li>
-
-            <li class="nav-item">
-              <a class="nav-link" href="/start.php">Start A League!</a>
-            </li>
-            <li class="nav-item">
-              <a class="nav-link" href="https://loco.poolshooters.com/" target="_blank">LO Login</a>
-            </li>
-
-<!--				 
-<li class="nav-item">
-<form class="form-inline" method="post" action='states.php'>
-
-<input type="hidden" name="submitted" value="Y">
-<input value="" class="form-control" placeholder="Division ID..." autocomplete="off" id="q_header" name="did" type="text" size="10" onkeyup="this.value=this.value.replace(/[^0-9]/g, '');if(this.value==0){this.value='';}"/>
-</form>
--->
-            
-          </ul>
-        </div>
-      </div>
+<header>
+  <div class="container header-inner">
+  <div class="logo"><a href="/" class="logo">pool<span>shooters</span>.com</a></div>
+    <button class="hamburger" aria-label="Toggle menu">
+      <span></span>
+      <span></span>
+      <span></span>
+    </button>
+    <nav>
+      <a href="/">Home</a>
+      <a href="/start.php">Start a League</a>
+      <a href="/brackets.php">Brackets</a>
+      <a href="https://scores.playpool.io/">NAPA Play</a>
+      <a href="https://races.napaleagues.com">Race Calc</a>
+      <a href="https://poolhub.live" target="_blank">PoolHub</a>
+      <a href="https://facebook.com/napaleagues" target="_blank">Facebook</a>
+      <a href="https://loco.poolshooters.com/">LO Login</a>
     </nav>
-	<div align="CENTER" style="color: #002664">&nbsp;</div>
+  </div>
+</header>
+<section>
+  <div class="container">
+    <h2>Round Scores</h2>
+    <p class="section-sub">View all round scores.</p>
+
 <!-- Page Content -->
-<div class="container">
-<h5 class="my-4"><a href="https://paper.playpool.io/print_schedule_web.php?did=13744" class="text-danger">Division 13744 Standings</a></h5>
-  <div class="card mt-4">
-    <div class="card-body">
-<table width="100%" cellspacing="1" cellpadding="8" class="table-bordered"><tbody><tr><td colspan="2" bgcolor="#002664"><div align="center" class="text-white"><h4>Round 21 Scores</h4></div></td></tr>
-<tr><td colspan="2" bgcolor="#BB133E" align="center"><font color="white"><strong>Friday, Aug. 28, 2026</strong></font></td>
-</tr><tr><td class="text-center" valign="top" bgcolor="#ffffff" width="50%">Tough Breaks<br><a href="https://poolshooters.com/scores.php?tid=104366&amp;did=13744&amp;date=2026-08-28&amp;homeTeam=104366&amp;format=Team&amp;mid=0&amp;hyper=N" target="_blank"><small>[view score sheet]</small></a></td><td class="text-center">26 (match points) </td></tr>
-<tr><td class="text-center" valign="top" bgcolor="#ffffff" width="50%">Lips and Sticks<br><a href="https://poolshooters.com/scores.php?tid=104372&amp;did=13744&amp;date=2026-08-28&amp;homeTeam=104372&amp;format=Team&amp;mid=0&amp;hyper=N" target="_blank"><small>[view score sheet]</small></a></td><td class="text-center">65 (match points) </td></tr>
-<tr><td colspan="2" bgcolor="#eeeeee"></td></tr>
 
-<tr><td class="text-center" valign="top" bgcolor="#ffffff" width="50%">Friday bank managers<br><a href="https://poolshooters.com/scores.php?tid=104370&amp;did=13744&amp;date=2026-08-28&amp;homeTeam=104370&amp;format=Team&amp;mid=0&amp;hyper=N" target="_blank"><small>[view score sheet]</small></a></td><td class="text-center">25 (match points) </td></tr>
-<tr><td class="text-center" valign="top" bgcolor="#ffffff" width="50%">Amateur Pros<br><a href="https://poolshooters.com/scores.php?tid=104367&amp;did=13744&amp;date=2026-08-28&amp;homeTeam=104367&amp;format=Team&amp;mid=0&amp;hyper=N" target="_blank"><small>[view score sheet]</small></a></td><td class="text-center">65 (match points) </td></tr>
-<tr><td colspan="2" bgcolor="#eeeeee"></td></tr>
+<table class="table table-striped-2"><tbody><tr><td colspan="2" style="background-color:#002664 !important;" '=""><div align="center" class="text-white"><h4>Round 21 Scores</h4></div></td></tr>
+<tr><td colspan="2" style="background-color:#BB133E !important;" '="" align="center"><font color="white"><strong>Friday, Aug. 28, 2026</strong></font></td>
+</tr><tr><td align="center" valign="top" class="col-6">Tough Breaks<br><a href="scores.php?tid=104366&amp;did=13744&amp;date=2026-08-28&amp;homeTeam=104366&amp;format=Team&amp;mid=0&amp;hyper=N" target="_blank"><small>[view score sheet]</small></a></td><td class="text-center">26 (match points) </td></tr>
+<tr><td align="center" valign="top" class="col-6">Lips and Sticks<br><a href="scores.php?tid=104372&amp;did=13744&amp;date=2026-08-28&amp;homeTeam=104372&amp;format=Team&amp;mid=0&amp;hyper=N" target="_blank"><small>[view score sheet]</small></a></td><td class="text-center">65 (match points) </td></tr>
+<tr><td align="center" valign="top" class="col-6" colspan="2" style="background-color:#002664 !important;">&nbsp;</td></tr>
 
-<tr><td class="text-center" valign="top" bgcolor="#ffffff" width="50%">Hit and Run<br><a href="https://poolshooters.com/scores.php?tid=104371&amp;did=13744&amp;date=2026-08-28&amp;homeTeam=104371&amp;format=Team&amp;mid=0&amp;hyper=N" target="_blank"><small>[view score sheet]</small></a></td><td class="text-center">41 (match points) </td></tr>
-<tr><td class="text-center" valign="top" bgcolor="#ffffff" width="50%">Take Two<br><a href="https://poolshooters.com/scores.php?tid=104369&amp;did=13744&amp;date=2026-08-28&amp;homeTeam=104369&amp;format=Team&amp;mid=0&amp;hyper=N" target="_blank"><small>[view score sheet]</small></a></td><td class="text-center">51 (match points) </td></tr>
-<tr><td colspan="2" bgcolor="#eeeeee"></td></tr>
+<tr><td align="center" valign="top" class="col-6">Friday bank managers<br><a href="scores.php?tid=104370&amp;did=13744&amp;date=2026-08-28&amp;homeTeam=104370&amp;format=Team&amp;mid=0&amp;hyper=N" target="_blank"><small>[view score sheet]</small></a></td><td class="text-center">25 (match points) </td></tr>
+<tr><td align="center" valign="top" class="col-6">Amateur Pros<br><a href="scores.php?tid=104367&amp;did=13744&amp;date=2026-08-28&amp;homeTeam=104367&amp;format=Team&amp;mid=0&amp;hyper=N" target="_blank"><small>[view score sheet]</small></a></td><td class="text-center">65 (match points) </td></tr>
+<tr><td align="center" valign="top" class="col-6" colspan="2" style="background-color:#002664 !important;">&nbsp;</td></tr>
 
-<tr><td class="text-center" valign="top" bgcolor="#ffffff" width="50%">Queen of Kings<br><a href="https://poolshooters.com/scores.php?tid=104368&amp;did=13744&amp;date=2026-08-28&amp;homeTeam=104368&amp;format=Team&amp;mid=0&amp;hyper=N" target="_blank"><small>[view score sheet]</small></a></td><td class="text-center">51 (match points) </td></tr>
-<tr><td class="text-center" valign="top" bgcolor="#ffffff" width="50%">Ball Scratchers<br><a href="https://poolshooters.com/scores.php?tid=104373&amp;did=13744&amp;date=2026-08-28&amp;homeTeam=104373&amp;format=Team&amp;mid=0&amp;hyper=N" target="_blank"><small>[view score sheet]</small></a></td><td class="text-center">47 (match points) </td></tr>
-<tr><td colspan="2" bgcolor="#eeeeee"></td></tr>
+<tr><td align="center" valign="top" class="col-6">Hit and Run<br><a href="scores.php?tid=104371&amp;did=13744&amp;date=2026-08-28&amp;homeTeam=104371&amp;format=Team&amp;mid=0&amp;hyper=N" target="_blank"><small>[view score sheet]</small></a></td><td class="text-center">41 (match points) </td></tr>
+<tr><td align="center" valign="top" class="col-6">Take Two<br><a href="scores.php?tid=104369&amp;did=13744&amp;date=2026-08-28&amp;homeTeam=104369&amp;format=Team&amp;mid=0&amp;hyper=N" target="_blank"><small>[view score sheet]</small></a></td><td class="text-center">51 (match points) </td></tr>
+<tr><td align="center" valign="top" class="col-6" colspan="2" style="background-color:#002664 !important;">&nbsp;</td></tr>
+
+<tr><td align="center" valign="top" class="col-6">Queen of Kings<br><a href="scores.php?tid=104368&amp;did=13744&amp;date=2026-08-28&amp;homeTeam=104368&amp;format=Team&amp;mid=0&amp;hyper=N" target="_blank"><small>[view score sheet]</small></a></td><td class="text-center">51 (match points) </td></tr>
+<tr><td align="center" valign="top" class="col-6">Ball Scratchers<br><a href="scores.php?tid=104373&amp;did=13744&amp;date=2026-08-28&amp;homeTeam=104373&amp;format=Team&amp;mid=0&amp;hyper=N" target="_blank"><small>[view score sheet]</small></a></td><td class="text-center">47 (match points) </td></tr>
+<tr><td align="center" valign="top" class="col-6" colspan="2" style="background-color:#002664 !important;">&nbsp;</td></tr>
  </tbody></table>
     </div>
-  </div>
-</div>
+
     <!-- /.container -->
 <p>
     <!-- Footer -->
-    </p><footer class="py-5 bg-dark">
-      <div class="container">
-        <p class="m-0 text-center text-white">© North American Poolshooters Association</p>
-        <a href="terms.php"><p class="m-0 text-center text-white">Terms and Conditions</p></a>
-        <a href="privacy.php"><p class="m-0 text-center text-white">Privacy Policy</p></a>
-      </div>
-      <!-- /.container -->
-    </footer>
+<br><br>
+</p><footer>
+  <div class="container">
+    <p>© North American Poolshooters Association</p>
+    <p style="margin-top:10px;">
+      <a href="/terms.php">Terms and Conditions</a> ·
+      <a href="/privacy.php">Privacy Policy</a>
+    </p>
+  </div>
+</footer>
 
-    <!-- Bootstrap core JavaScript -->
-    <script src="https://playnapa.io/vendor/jquery/jquery.min.js"></script>
-    <script src="https://playnapa.io/vendor/bootstrap/js/bootstrap.bundle.min.js"></script>	
+<script>
+  const hamburger = document.querySelector('.hamburger');
+  const nav = document.querySelector('nav');
+
+  hamburger.addEventListener('click', () => {
+    nav.classList.toggle('open');
+    hamburger.classList.toggle('active');
+  });
+
+  nav.querySelectorAll('a').forEach(link => {
+    link.addEventListener('click', () => {
+      nav.classList.remove('open');
+      hamburger.classList.remove('active');
+    });
+  });
+</script>
+
+
+	
 
   
-</body></html>
+</section></body></html>
