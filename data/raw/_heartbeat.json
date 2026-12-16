@@ -1,5 +1,5 @@
 {
-  "updated_utc": "2026-12-16T07:58:47+00:00",
+  "updated_utc": "2026-12-16T22:48:51+00:00",
   "mode": "scheduled-all",
   "run_date": "2026-12-16",
   "due": [
@@ -10,332 +10,301 @@
     14538,
     14567
   ],
-  "carryover": [
-    13077,
-    13205,
-    13298,
-    13299,
-    13711,
-    13722,
-    13723,
-    13743,
-    13744,
-    13881,
-    13937,
-    13985,
-    13986,
-    14022,
-    14050,
-    14064,
-    14538,
-    14542,
-    14567,
-    14659,
-    14673,
-    14674
-  ],
+  "carryover": [],
   "backfilled": [
-    13077,
-    13205,
     13298,
     13299,
-    13711,
-    13722,
-    13723,
-    13743,
-    13744,
-    13881,
-    13937,
     13985,
     13986,
-    14022,
-    14050,
-    14064,
     14538,
-    14542,
-    14567,
-    14659,
-    14673,
-    14674
+    14567
   ],
   "divisions": {
     "13077": {
       "captured": [
-        "division",
         "flex",
-        "leaderboard",
         "roster_grid",
         "schedule",
         "scratch"
       ],
       "unchanged": [
+        "division",
+        "leaderboard",
         "live_scores"
       ]
     },
     "13985": {
       "captured": [
-        "division",
         "flex",
-        "leaderboard",
         "roster_grid",
         "schedule",
         "scratch"
       ],
       "unchanged": [
+        "division",
+        "leaderboard",
         "live_scores"
       ]
     },
     "14022": {
       "captured": [
-        "division",
         "flex",
-        "leaderboard",
         "roster_grid",
         "schedule",
         "scratch"
       ],
       "unchanged": [
+        "division",
+        "leaderboard",
         "live_scores"
       ]
     },
     "13986": {
       "captured": [
-        "division",
         "flex",
-        "leaderboard",
         "roster_grid",
         "schedule",
         "scratch"
       ],
       "unchanged": [
+        "division",
+        "leaderboard",
         "live_scores"
       ]
     },
     "13937": {
       "captured": [
-        "division",
         "flex",
-        "leaderboard",
         "roster_grid",
         "schedule",
         "scratch"
       ],
       "unchanged": [
+        "division",
+        "leaderboard",
         "live_scores"
       ]
     },
     "13881": {
       "captured": [
-        "division",
         "flex",
-        "leaderboard",
         "roster_grid",
         "schedule",
         "scratch"
       ],
       "unchanged": [
+        "division",
+        "leaderboard",
         "live_scores"
       ]
     },
     "13711": {
       "captured": [
-        "division",
         "flex",
-        "leaderboard",
         "roster_grid",
         "schedule",
         "scratch"
       ],
       "unchanged": [
+        "division",
+        "leaderboard",
         "live_scores"
       ]
     },
     "13299": {
       "captured": [
-        "division",
         "flex",
-        "leaderboard",
         "roster_grid",
         "schedule",
         "scratch"
       ],
       "unchanged": [
+        "division",
+        "leaderboard",
         "live_scores"
       ]
     },
     "13205": {
       "captured": [
-        "division",
         "flex",
-        "leaderboard",
         "roster_grid",
         "schedule",
         "scratch"
       ],
       "unchanged": [
+        "division",
+        "leaderboard",
         "live_scores"
       ]
     },
     "13744": {
       "captured": [
-        "division",
         "flex",
-        "leaderboard",
         "roster_grid",
         "schedule",
         "scratch"
       ],
       "unchanged": [
+        "division",
+        "leaderboard",
         "live_scores"
       ]
     },
     "13723": {
       "captured": [
-        "division",
         "flex",
-        "leaderboard",
         "roster_grid",
         "schedule",
         "scratch"
       ],
       "unchanged": [
+        "division",
+        "leaderboard",
         "live_scores"
       ]
     },
     "13743": {
       "captured": [
-        "division",
         "flex",
-        "leaderboard",
         "roster_grid",
         "schedule",
         "scratch"
       ],
       "unchanged": [
+        "division",
+        "leaderboard",
         "live_scores"
       ]
     },
     "13722": {
       "captured": [
-        "division",
         "flex",
-        "leaderboard",
-        "live_scores",
-        "roster_grid",
-        "schedule",
-        "scratch"
-      ],
-      "unchanged": []
-    },
-    "13298": {
-      "captured": [
-        "division",
-        "flex",
-        "leaderboard",
         "roster_grid",
         "schedule",
         "scratch"
       ],
       "unchanged": [
+        "division",
+        "leaderboard",
+        "live_scores"
+      ]
+    },
+    "13298": {
+      "captured": [
+        "flex",
+        "roster_grid",
+        "schedule",
+        "scratch"
+      ],
+      "unchanged": [
+        "division",
+        "leaderboard",
         "live_scores"
       ]
     },
     "14050": {
       "captured": [
-        "division",
         "flex",
-        "leaderboard",
-        "live_scores",
-        "roster_grid",
-        "schedule",
-        "scratch"
-      ],
-      "unchanged": []
-    },
-    "14064": {
-      "captured": [
-        "division",
-        "flex",
-        "leaderboard",
-        "live_scores",
-        "roster_grid",
-        "schedule",
-        "scratch"
-      ],
-      "unchanged": []
-    },
-    "14538": {
-      "captured": [
-        "division",
-        "flex",
-        "leaderboard",
-        "live_scores",
-        "roster_grid",
-        "schedule",
-        "scratch"
-      ],
-      "unchanged": []
-    },
-    "14542": {
-      "captured": [
-        "division",
-        "flex",
-        "leaderboard",
         "roster_grid",
         "schedule",
         "scratch"
       ],
       "unchanged": [
+        "division",
+        "leaderboard",
+        "live_scores"
+      ]
+    },
+    "14064": {
+      "captured": [
+        "flex",
+        "roster_grid",
+        "schedule",
+        "scratch"
+      ],
+      "unchanged": [
+        "division",
+        "leaderboard",
+        "live_scores"
+      ]
+    },
+    "14538": {
+      "captured": [
+        "flex",
+        "live_scores",
+        "roster_grid",
+        "schedule",
+        "scratch"
+      ],
+      "unchanged": [
+        "division",
+        "leaderboard"
+      ]
+    },
+    "14542": {
+      "captured": [
+        "flex",
+        "roster_grid",
+        "schedule",
+        "scratch"
+      ],
+      "unchanged": [
+        "division",
+        "leaderboard",
         "live_scores"
       ]
     },
     "14567": {
       "captured": [
-        "division",
         "flex",
-        "leaderboard",
         "live_scores",
         "roster_grid",
         "schedule",
         "scratch"
       ],
-      "unchanged": []
+      "unchanged": [
+        "division",
+        "leaderboard"
+      ]
     },
     "14659": {
       "captured": [
-        "division",
         "flex",
-        "leaderboard",
-        "live_scores",
         "roster_grid",
         "schedule",
         "scratch"
       ],
-      "unchanged": []
+      "unchanged": [
+        "division",
+        "leaderboard",
+        "live_scores"
+      ]
     },
     "14673": {
       "captured": [
-        "division",
         "flex",
-        "leaderboard",
-        "live_scores",
         "roster_grid",
         "schedule",
         "scratch"
       ],
-      "unchanged": []
+      "unchanged": [
+        "division",
+        "leaderboard",
+        "live_scores"
+      ]
     },
     "14674": {
       "captured": [
-        "division",
         "flex",
-        "leaderboard",
-        "live_scores",
         "roster_grid",
         "schedule",
         "scratch"
       ],
-      "unchanged": []
+      "unchanged": [
+        "division",
+        "leaderboard",
+        "live_scores"
+      ]
     }
   }
 }
