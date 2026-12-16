@@ -1,0 +1,2136 @@
+<html lang="en"><head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="google-site-verification" content="zOdhWUXW7rHW00rvhjMUI636TfPs7T9OMZ0whgmYhTk">
+<meta name="facebook-domain-verification" content="m7hkhpkk3qoxjimfy3luxsrs977wym">
+<meta name="description" content="Home of the NAPA Pool League, the Poolshooters Tour, CueSpeed and Billiard Life.">
+<!-- Open Graph -->
+<meta property="og:title" content="NAPA - North American Poolshooters Association">
+<meta property="og:description" content="Home of the NAPA Pool League, the Poolshooters Tour, CueSpeed and Billiard Life.">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://poolshooters.com/">
+<meta property="og:image" content="https://poolshooters.com/images/poolshooters.png">
+<!-- Twitter -->
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="NAPA - North American Poolshooters Association">
+<meta name="twitter:description" content="Home of the NAPA Pool League, the Poolshooters Tour, CueSpeed and Billiard Life.">
+<meta name="twitter:image" content="https://poolshooters.com/images/poolshooters.png">
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.min.js"></script>
+<link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet">
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/4.7.0/css/font-awesome.min.css">
+<link rel="icon" href="https://poolshooters.com/logo.ico" type="image/x-icon">
+<title>Division Details</title>
+
+<style>
+:root {
+  --navy: #002664;
+  --red: #c41e3a;
+  --green: #2e8b57;
+  --light: #f8f9fa;
+  --dark: #1a1a1a;
+  --gray: #6c757d;
+}
+a {
+  color: var(--red);           /* Change this to whatever color you want */
+  text-decoration: none;       /* none | underline | overline | line-through */
+  transition: color 0.2s ease;
+}
+* { box-sizing: border-box; margin: 0; padding: 0; }
+body {
+  font-family: system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+  line-height: 1.6;
+  color: var(--dark);
+  background: #fff;
+}
+.container { max-width: 1100px; margin: 0 auto; padding: 0 20px; }
+header {
+  background: var(--navy);
+  color: white;
+  padding: 14px 0;
+  position: sticky;
+  top: 0;
+  z-index: 100;
+}
+.newsletter_container { max-width: 1100px; margin: 0 auto; padding: 0 40px; }
+header {
+  background: var(--navy);
+  color: white;
+  padding: 14px 0;
+  position: sticky;
+  top: 0;
+  z-index: 100;
+}
+.header-inner {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  position: relative;
+}
+.logo {
+  font-weight: 700;
+  font-size: 1.4rem;
+}
+
+/*.logo span { color: #e74c3c; }*/
+
+.logo span { color: #ffd700; }
+ 
+
+.logo a {
+  color: white;	
+  text-decoration: none;       /* none | underline | overline | line-through */
+}
+.btn-custom-red {
+  background-color: #BB133A;
+  border-color: #BB133A;
+  color: white;
+}
+.btn-custom-red:hover,
+.btn-custom-red:focus,
+.btn-custom-red:active {
+  background-color: #BB133A;
+  border-color: #BB133A;
+  color: white;
+}
+/* Hamburger button */
+.hamburger {
+  display: none;
+  background: none;
+  border: none;
+  cursor: pointer;
+  padding: 8px;
+  z-index: 101;
+}
+.hamburger span {
+  display: block;
+  width: 25px;
+  height: 3px;
+  background: white;
+  margin: 5px 0;
+  transition: all 0.3s ease;
+  border-radius: 2px;
+}
+.hamburger.active span:nth-child(1) {
+  transform: rotate(45deg) translate(6px, 6px);
+}
+.hamburger.active span:nth-child(2) {
+  opacity: 0;
+}
+.hamburger.active span:nth-child(3) {
+  transform: rotate(-45deg) translate(7px, -7px);
+}
+  .play-formats {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(180px, 1fr));
+    gap: 16px;
+    max-width: 900px;
+    margin: 0 auto;
+  }
+  .play-format-card {
+    background: var(--light);
+    padding: 24px 16px;
+    border-radius: 12px;
+    text-align: center;
+    border: 1px solid #eee;
+  }
+  .play-format-card a {
+  color: green;
+  text-decoration: none;
+  }
+  
+   .league-card {
+    background: var(--light);
+    padding: 24px 16px;
+    border-radius: 12px;
+    text-align: center;
+    border: 1px solid #eee;
+  } 
+  .league-card a {
+  color: #BB133E;
+  text-decoration: none;
+  }  
+  .top-formats {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(180px, 1fr));
+    gap: 16px;
+    max-width: 900px;
+    margin: 0 auto;
+  }
+   .top-card {
+    background: #BB133E;
+    padding: 24px 16px;
+    border-radius: 12px;
+    text-align: center;
+    border: 1px solid #eee;
+  } 
+  .top-card a {
+  color: #FFFFFF;
+  text-decoration: none;
+  }  
+  
+nav a {
+  color: white;
+  text-decoration: none;
+  margin-left: 22px;
+  font-weight: 500;
+  font-size: 0.95rem;
+}
+nav a:hover { opacity: 0.8; }
+
+/* Search bar under header */
+.search-bar {
+  background: #f1f3f5;
+  border-bottom: 1px solid #e0e0e0;
+  padding: 14px 0;
+}
+.search-inner {
+  display: flex;
+  gap: 16px;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: center;
+}
+.search-form {
+  display: flex;
+  align-items: center;
+  background: white;
+  border-radius: 8px;
+  overflow: hidden;
+  border: 1px solid #ddd;
+  flex: 1;
+  min-width: 240px;
+  max-width: 420px;
+}
+.search-form input {
+  flex: 1;
+  border: none;
+  padding: 12px 14px;
+  font-size: 0.95rem;
+  outline: none;
+}
+.search-form button {
+  background: var(--navy);
+  color: white;
+  border: none;
+  padding: 12px 18px;
+  cursor: pointer;
+  font-weight: 600;
+  font-size: 0.9rem;
+}
+.search-form button:hover {
+  background: #003d99;
+}
+.search-label {
+  font-size: 0.75rem;
+  color: var(--gray);
+  font-weight: 600;
+  text-transform: uppercase;
+  letter-spacing: 0.5px;
+  margin-bottom: 4px;
+  display: block;
+}
+.search-group {
+  display: flex;
+  flex-direction: column;
+  flex: 1;
+  min-width: 240px;
+  max-width: 420px;
+}
+
+.hero {
+  background: linear-gradient(135deg, var(--navy) 0%, #003d99 100%);
+  color: white;
+  padding: 90px 0 70px;
+  text-align: center;
+}
+.hero h1 {
+  font-size: 2.8rem;
+  font-weight: 800;
+  line-height: 1.2;
+  margin-bottom: 12px;
+}
+.player-count {
+  font-size: 1.6rem;
+  font-weight: 600;
+  margin: 20px 0 36px;
+  opacity: 0.95;
+}
+.player-count strong {
+  color: #ffd700;
+  font-size: 2rem;
+}
+.cta-group {
+  display: flex;
+  gap: 16px;
+  justify-content: center;
+  flex-wrap: wrap;
+}
+.btn-primary {
+  background: var(--red);
+  color: white;
+  padding: 14px 32px;
+  border-radius: 8px;
+  text-decoration: none;
+  font-weight: 700;
+  font-size: 1.05rem;
+  display: inline-block;
+}
+.btn-secondary {
+  background: transparent;
+  color: white;
+  padding: 14px 32px;
+  border-radius: 8px;
+  text-decoration: none;
+  font-weight: 600;
+  font-size: 1.05rem;
+  border: 2px solid white;
+  display: inline-block;
+}
+section { padding: 70px 0; }
+h2 {
+  font-size: 2.1rem;
+  text-align: center;
+  margin-bottom: 10px;
+  color: var(--navy);
+}
+.section-sub {
+  text-align: center;
+  color: var(--gray);
+  max-width: 620px;
+  margin: 0 auto 40px;
+  font-size: 1.05rem;
+}
+.gear-section,
+.announcement-section {
+  padding-top: 10px;
+  padding-bottom: 60px;
+}
+.links-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+  gap: 20px;
+}
+.link-card {
+  background: var(--light);
+  padding: 20px 16px;
+  border-radius: 12px;
+  text-align: center;
+  text-decoration: none;
+  color: var(--dark);
+  transition: transform 0.15s, box-shadow 0.15s;
+  border: 1px solid #eee;
+}
+.link-card:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 8px 20px rgba(0,0,0,0.08);
+}
+.link-card img {
+  width: 100%;
+  max-width: 300px;
+  height: 200px;
+  object-fit: contain;
+  margin-bottom: 14px;
+  mix-blend-mode: multiply;
+}
+.link-card h3 {
+  color: var(--navy);
+  margin-bottom: 6px;
+  font-size: 1.1rem;
+}
+.link-card p { color: var(--gray); font-size: 0.88rem; }
+/*.gear-section { background: #f8f9fa; }*/
+footer {
+  background: #002664;
+  color: #fff;
+  text-align: center;
+  padding: 30px 0;
+  font-size: 0.9rem;
+}
+footer a { color: #fff; text-decoration: none; }
+
+@media (max-width: 700px) {
+  .hero h1 { font-size: 2rem; }
+  .hero { padding: 60px 0 50px; }
+  section { padding: 50px 0; }
+
+  .hamburger { display: block; }
+
+  nav {
+    display: none;
+    position: absolute;
+    top: 100%;
+    left: 0;
+    right: 0;
+    background: var(--navy);
+    flex-direction: column;
+    padding: 10px 0 20px;
+    box-shadow: 0 8px 16px rgba(0,0,0,0.2);
+  }
+  nav.open {
+    display: flex;
+  }
+  nav a {
+    margin: 0;
+    padding: 14px 24px;
+    font-size: 1.05rem;
+    border-bottom: 1px solid rgba(255,255,255,0.08);
+  }
+  nav a:last-child {
+    border-bottom: none;
+  }
+
+  .search-inner {
+    flex-direction: column;
+    align-items: stretch;
+  }
+  .search-group, .search-form {
+    max-width: none;
+  }
+}
+</style>
+
+<style>
+.team-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+  gap: 28px;
+  margin-top: 20px;
+}
+.team-card {
+  background: var(--light);
+  border-radius: 16px;
+  padding: 28px 20px;
+  text-align: center;
+  border: 1px solid #eee;
+  transition: transform 0.2s, box-shadow 0.2s;
+}
+.team-card:hover {
+  transform: translateY(-6px);
+  box-shadow: 0 12px 28px rgba(0,38,100,0.12);
+}
+.silhouette {
+  width: 140px;
+  height: 180px;
+  margin: 0 auto 18px;
+  border-radius: 12px;
+  overflow: hidden;
+  background: #fff;
+}
+.silhouette img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: center top;
+}
+.team-card h3 { color: var(--navy); font-size: 1.25rem; margin-bottom: 4px; }
+.team-card .title { color: var(--red); font-weight: 600; font-size: 0.95rem; margin-bottom: 12px; }
+.team-card p { color: var(--gray); font-size: 0.92rem; line-height: 1.5; }
+
+
+/*  BEGIN EVENTS PAGE CODE */
+
+
+.timeline {
+    border-left: 3px solid #727cf5;
+    border-bottom-right-radius: 4px;
+    border-top-right-radius: 4px;
+    background: rgba(114, 124, 245, 0.09);
+    margin: 0 auto;
+    letter-spacing: 0.2px;
+    position: relative;
+    line-height: 1.4em;
+    font-size: 1.03em;
+    padding: 50px;
+    list-style: none;
+    text-align: left;
+    max-width: 70%;
+}
+
+@media (max-width: 767px) {
+    .timeline {
+        max-width: 98%;
+        padding: 25px;
+    }
+}
+
+.timeline h1 {
+    font-weight: 300;
+    font-size: 1.4em;
+}
+
+.timeline h2,
+.timeline h3 {
+    font-weight: 600;
+    font-size: 1rem;
+    margin-bottom: 10px;
+}
+
+.timeline .event {
+    border-bottom: 1px dashed #e8ebf1;
+    padding-bottom: 15px;
+    margin-bottom: 25px;
+    position: relative;
+}
+
+@media (max-width: 767px) {
+    .timeline .event {
+        padding-top: 30px;
+    }
+}
+
+.timeline .event:last-of-type {
+    padding-bottom: 0;
+    margin-bottom: 0;
+    border: none;
+}
+
+.timeline .event:before,
+.timeline .event:after {
+    position: absolute;
+    display: block;
+    top: 0;
+}
+
+.timeline .event:before {
+    left: -207px;
+    content: attr(data-date);
+    text-align: right;
+    font-weight: 100;
+    font-size: 0.9em;
+    min-width: 120px;
+}
+
+@media (max-width: 767px) {
+    .timeline .event:before {
+        left: 0px;
+        text-align: left;
+    }
+}
+
+.timeline .event:after {
+    -webkit-box-shadow: 0 0 0 3px #727cf5;
+    box-shadow: 0 0 0 3px #727cf5;
+    left: -55.8px;
+    background: #fff;
+    border-radius: 50%;
+    height: 9px;
+    width: 9px;
+    content: "";
+    top: 5px;
+}
+
+@media (max-width: 767px) {
+    .timeline .event:after {
+        left: -31.8px;
+    }
+}
+
+.rtl .timeline {
+    border-left: 0;
+    text-align: right;
+    border-bottom-right-radius: 0;
+    border-top-right-radius: 0;
+    border-bottom-left-radius: 4px;
+    border-top-left-radius: 4px;
+    border-right: 3px solid #727cf5;
+}
+
+.rtl .timeline .event::before {
+    left: 0;
+    right: -170px;
+}
+
+.rtl .timeline .event::after {
+    left: 0;
+    right: -55.8px;
+}
+
+.event-schedule-area .section-title .title-text {
+    margin-bottom: 50px;
+}
+
+.event-schedule-area .tab-area .nav-tabs {
+    border-bottom: inherit;
+}
+
+.event-schedule-area .tab-area .nav {
+    border-bottom: inherit;
+    display: -webkit-box;
+    display: -ms-flexbox;
+    display: flex;
+    -webkit-box-orient: vertical;
+    -webkit-box-direction: normal;
+    -ms-flex-direction: column;
+    flex-direction: column;
+    margin-top: 80px;
+}
+
+.event-schedule-area .tab-area .nav-item {
+    margin-bottom: 75px;
+}
+.event-schedule-area .tab-area .nav-item .nav-link {
+    text-align: center;
+    font-size: 22px;
+    color: #333;
+    font-weight: 600;
+    border-radius: inherit;
+    border: inherit;
+    padding: 0px;
+    text-transform: capitalize !important;
+}
+.event-schedule-area .tab-area .nav-item .nav-link.active {
+    color: #4125dd;
+    background-color: transparent;
+}
+
+.event-schedule-area .tab-area .tab-content .table {
+    margin-bottom: 0;
+    width: 80%;
+}
+.event-schedule-area .tab-area .tab-content .table thead td,
+.event-schedule-area .tab-area .tab-content .table thead th {
+    border-bottom-width: 1px;
+    font-size: 20px;
+    font-weight: 600;
+    color: #252525;
+}
+.event-schedule-area .tab-area .tab-content .table td,
+.event-schedule-area .tab-area .tab-content .table th {
+    border: 1px solid #b7b7b7;
+    padding-left: 30px;
+}
+.event-schedule-area .tab-area .tab-content .table tbody th .heading,
+.event-schedule-area .tab-area .tab-content .table tbody td .heading {
+    font-size: 16px;
+    text-transform: capitalize;
+    margin-bottom: 16px;
+    font-weight: 500;
+    color: #252525;
+    margin-bottom: 6px;
+}
+.event-schedule-area .tab-area .tab-content .table tbody th span,
+.event-schedule-area .tab-area .tab-content .table tbody td span {
+    color: #4125dd;
+    font-size: 18px;
+    text-transform: uppercase;
+    margin-bottom: 6px;
+    display: block;
+}
+.event-schedule-area .tab-area .tab-content .table tbody th span.date,
+.event-schedule-area .tab-area .tab-content .table tbody td span.date {
+    color: #656565;
+    font-size: 14px;
+    font-weight: 500;
+    margin-top: 15px;
+}
+.event-schedule-area .tab-area .tab-content .table tbody th p {
+    font-size: 14px;
+    margin: 0;
+    font-weight: normal;
+}
+
+.event-schedule-area-two .section-title .title-text h2 {
+    margin: 0px 0 15px;
+}
+
+.event-schedule-area-two ul.custom-tab {
+    -webkit-box-pack: center;
+    -ms-flex-pack: center;
+    justify-content: center;
+    border-bottom: 1px solid #dee2e6;
+    margin-bottom: 30px;
+}
+.event-schedule-area-two ul.custom-tab li {
+    margin-right: 70px;
+    position: relative;
+}
+.event-schedule-area-two ul.custom-tab li a {
+    color: #252525;
+    font-size: 25px;
+    line-height: 25px;
+    font-weight: 600;
+    text-transform: capitalize;
+    padding: 35px 0;
+    position: relative;
+}
+.event-schedule-area-two ul.custom-tab li a:hover:before {
+    width: 100%;
+}
+.event-schedule-area-two ul.custom-tab li a:before {
+    position: absolute;
+    left: 0;
+    bottom: 0;
+    content: "";
+    background: #4125dd;
+    width: 0;
+    height: 2px;
+    -webkit-transition: all 0.4s;
+    -o-transition: all 0.4s;
+    transition: all 0.4s;
+}
+.event-schedule-area-two ul.custom-tab li a.active {
+    color: #4125dd;
+}
+
+.event-schedule-area-two .primary-btn {
+    margin-top: 40px;
+}
+
+.event-schedule-area-two .tab-content .table {
+    -webkit-box-shadow: 0 1px 30px rgba(0, 0, 0, 0.1);
+    box-shadow: 0 1px 30px rgba(0, 0, 0, 0.1);
+    margin-bottom: 0;
+}
+.event-schedule-area-two .tab-content .table thead {
+    background-color: #007bff;
+    color: #fff;
+    font-size: 20px;
+}
+.event-schedule-area-two .tab-content .table thead tr th {
+    padding: 20px;
+    border: 0;
+}
+.event-schedule-area-two .tab-content .table tbody {
+    background: #fff;
+}
+.event-schedule-area-two .tab-content .table tbody tr.inner-box {
+    border-bottom: 1px solid #dee2e6;
+}
+.event-schedule-area-two .tab-content .table tbody tr th {
+    border: 0;
+    padding: 30px 20px;
+    vertical-align: middle;
+}
+.event-schedule-area-two .tab-content .table tbody tr th .event-date {
+    color: #252525;
+    text-align: center;
+}
+.event-schedule-area-two .tab-content .table tbody tr th .event-date span {
+    font-size: 50px;
+    line-height: 50px;
+    font-weight: normal;
+}
+.event-schedule-area-two .tab-content .table tbody tr td {
+    padding: 30px 20px;
+    vertical-align: middle;
+}
+.event-schedule-area-two .tab-content .table tbody tr td .r-no span {
+    color: #252525;
+}
+.event-schedule-area-two .tab-content .table tbody tr td .event-wrap h3 a {
+    font-size: 20px;
+    line-height: 20px;
+    color: #cf057c;
+    -webkit-transition: all 0.4s;
+    -o-transition: all 0.4s;
+    transition: all 0.4s;
+}
+.event-schedule-area-two .tab-content .table tbody tr td .event-wrap h3 a:hover {
+    color: #4125dd;
+}
+.event-schedule-area-two .tab-content .table tbody tr td .event-wrap .categories {
+    display: -webkit-inline-box;
+    display: -ms-inline-flexbox;
+    display: inline-flex;
+    margin: 10px 0;
+}
+.event-schedule-area-two .tab-content .table tbody tr td .event-wrap .categories a {
+    color: #252525;
+    font-size: 16px;
+    margin-left: 10px;
+    -webkit-transition: all 0.4s;
+    -o-transition: all 0.4s;
+    transition: all 0.4s;
+}
+.event-schedule-area-two .tab-content .table tbody tr td .event-wrap .categories a:before {
+    content: "\f07b";
+    font-family: fontawesome;
+    padding-right: 5px;
+}
+.event-schedule-area-two .tab-content .table tbody tr td .event-wrap .time span {
+    color: #252525;
+}
+.event-schedule-area-two .tab-content .table tbody tr td .event-wrap .organizers {
+    display: -webkit-inline-box;
+    display: -ms-inline-flexbox;
+    display: inline-flex;
+    margin: 10px 0;
+}
+.event-schedule-area-two .tab-content .table tbody tr td .event-wrap .organizers a {
+    color: #4125dd;
+    font-size: 16px;
+    -webkit-transition: all 0.4s;
+    -o-transition: all 0.4s;
+    transition: all 0.4s;
+}
+.event-schedule-area-two .tab-content .table tbody tr td .event-wrap .organizers a:hover {
+    color: #4125dd;
+}
+.event-schedule-area-two .tab-content .table tbody tr td .event-wrap .organizers a:before {
+    content: "\f007";
+    font-family: fontawesome;
+    padding-right: 5px;
+}
+.event-schedule-area-two .tab-content .table tbody tr td .primary-btn {
+    margin-top: 0;
+    text-align: center;
+}
+.event-schedule-area-two .tab-content .table tbody tr td .event-img img {
+    width: 100px;
+    height: 100px;
+    border-radius: 8px;
+}
+
+</style>
+
+</head>
+<body>
+
+
+
+<header>
+  <div class="container header-inner">
+  <div class="logo"><a href="/" class="logo">pool<span>shooters</span>.com</a></div>
+    <button class="hamburger" aria-label="Toggle menu">
+      <span></span>
+      <span></span>
+      <span></span>
+    </button>
+    <nav>
+      <a href="/">Home</a>
+      <a href="/start.php">Start a League</a>
+      <a href="/brackets.php">Brackets</a>
+      <a href="https://scores.playpool.io/">NAPA Play</a>
+      <a href="https://races.napaleagues.com">Race Calc</a>
+      <a href="https://poolhub.live" target="_blank">PoolHub</a>
+      <a href="https://facebook.com/napaleagues" target="_blank">Facebook</a>
+      <a href="https://loco.poolshooters.com/">LO Login</a>
+    </nav>
+  </div>
+</header>
+<section>
+  <div class="container">
+    <h2>Division Details</h2>
+    <p class="section-sub">Division ID: 13077</p>
+
+
+
+
+
+<!-- STANDINGS -->
+
+<table class="table table-bordered">
+		<tbody><tr><td valign="top" colspan="2" align="center" style="background-color:#EEEEEE !important;">	
+		
+<a href="division.php?did=13077" class="text-danger"><strong>OVERVIEW</strong></a><strong> |</strong>
+  <a href="division.php?did=13077&amp;view=leader&amp;ver=short" class="text-danger">
+    <strong>LEADER BOARD</strong>
+  </a>
+
+ 
+		  
+		  <strong>| <a href="division.php?did=13077&amp;view=flex" class="text-danger">FLEX POINT</a> | <a href="division.php?did=13077&amp;view=ach" class="text-danger">ACHIEVEMENTS</a> | <a href="division.php?did=13077&amp;view=hoh" class="text-danger">HALL OF HUSTLERS</a></strong></td></tr>
+<tr><td valign="top" align="right" class="col-6"><strong>Division ID:</strong></td><td valign="top" align="left" class="col-6">13077</td></tr>
+<tr><td valign="top" align="right"><strong>Division Name:</strong></td><td valign="top" align="left" class="col-6">Thursday "Big Table Felt" No Limit LC League</td></tr>
+	
+</tbody></table>
+<!-- flex point standings -- >
+
+<!-- INDIVIDUAL STANDINGS -->
+
+
+<div class="table-responsive">
+    <table class="table table-bordered table-condensed">
+    <tbody><tr><td valign="top" colspan="9" align="center" style="background-color:#002664 !important;">
+	<h2 class="text-white">INDIVIDUAL POINT STANDINGS</h2>
+	<span style="font-weight: bold; color: white;">AVERAGE POINTS PER MATCH EXCLUDING FORFEITS</span>
+	<span style="color: white;">
+    <br>MINIMUM MATCHES REQUIRED: 21<br>
+    MP = MATCHES PLAYED - TP = TOTAL POINTS<br>
+	* Forfeit Savior Matches do not count towards Individual Point Standings.
+    </span>
+	</td></tr>
+
+    <tr>
+    <td align="center"><strong>#</strong></td>
+    <td align="center"><strong>PLAYER</strong><br>(RATINGS)</td><td align="center"><strong>AP</strong></td>
+    <td align="center"><strong>MP</strong></td>
+    <td align="center"><strong><strong>FF<br>20</strong></strong></td>
+    <td align="center"><strong>FF<br>14</strong></td>
+    <td align="center"><strong>ADJ.<br>AP</strong></td>
+    <td align="center"><strong>ADJ.<br>MP</strong></td>
+    <td align="center"><strong>AVG<br>PPM</strong></td>
+    </tr>
+
+     <tr bgcolor="#FFFFFF">
+          <td align="center">1.</td>
+    <td align="center">Richard Tyler Miles<br>(12, 27, 30)
+    </td>
+    <td align="center">21</td>
+    <td align="center">1</td>
+    <td align="center">0</td>
+    <td align="center">0</td>
+    <td align="center">21</td>
+    <td align="center" style="background-color:red !important;">[ 1 ]</td>
+    <td align="center" class="table-warning">21.00</td>
+    </tr>
+     <tr bgcolor="#FFFFFF">
+          <td align="center">2.</td>
+    <td align="center">Mark Avery<br>(136, 107, 108)
+    </td>
+    <td align="center">73</td>
+    <td align="center">4</td>
+    <td align="center">0</td>
+    <td align="center">0</td>
+    <td align="center">73</td>
+    <td align="center" style="background-color:red !important;">[ 4 ]</td>
+    <td align="center" class="table-warning">18.25</td>
+    </tr>
+     <tr bgcolor="#FFFFFF">
+          <td align="center">3.</td>
+    <td align="center">Josh Thomashefsky<br>(106, 92, 86)
+    </td>
+    <td align="center">76</td>
+    <td align="center">5</td>
+    <td align="center">0</td>
+    <td align="center">0</td>
+    <td align="center">76</td>
+    <td align="center" style="background-color:red !important;">[ 5 ]</td>
+    <td align="center" class="table-warning">15.20</td>
+    </tr>
+     <tr bgcolor="#FFFFFF">
+          <td align="center">4.</td>
+    <td align="center">Tim Drake<br>(70, 54, 61)
+    </td>
+    <td align="center">156</td>
+    <td align="center">11</td>
+    <td align="center">0</td>
+    <td align="center">0</td>
+    <td align="center">156</td>
+    <td align="center" style="background-color:red !important;">[ 11 ]</td>
+    <td align="center" class="table-warning">14.18</td>
+    </tr>
+     <tr bgcolor="#FFFFFF">
+          <td align="center">5.</td>
+    <td align="center">Ernie Castillo<br>(47, 59, 47)
+    </td>
+    <td align="center">14</td>
+    <td align="center">1</td>
+    <td align="center">0</td>
+    <td align="center">0</td>
+    <td align="center">14</td>
+    <td align="center" style="background-color:red !important;">[ 1 ]</td>
+    <td align="center" class="table-warning">14.00</td>
+    </tr>
+     <tr bgcolor="#FFFFFF">
+          <td align="center">6.</td>
+    <td align="center">Richie Chan<br>(80, 84, 80)
+    </td>
+    <td align="center">14</td>
+    <td align="center">1</td>
+    <td align="center">0</td>
+    <td align="center">0</td>
+    <td align="center">14</td>
+    <td align="center" style="background-color:red !important;">[ 1 ]</td>
+    <td align="center" class="table-warning">14.00</td>
+    </tr>
+     <tr bgcolor="#FFFFFF">
+          <td align="center">7.</td>
+    <td align="center">Daniel Bennett<br>(75, 61, 50)
+    </td>
+    <td align="center">14</td>
+    <td align="center">1</td>
+    <td align="center">0</td>
+    <td align="center">0</td>
+    <td align="center">14</td>
+    <td align="center" style="background-color:red !important;">[ 1 ]</td>
+    <td align="center" class="table-warning">14.00</td>
+    </tr>
+     <tr bgcolor="#FFFFFF">
+          <td align="center">8.</td>
+    <td align="center">Tori Russick<br>(51, 57, 53)
+    </td>
+    <td align="center">27</td>
+    <td align="center">2</td>
+    <td align="center">0</td>
+    <td align="center">0</td>
+    <td align="center">27</td>
+    <td align="center" style="background-color:red !important;">[ 2 ]</td>
+    <td align="center" class="table-warning">13.50</td>
+    </tr>
+     <tr bgcolor="#FFFFFF">
+          <td align="center">9.</td>
+    <td align="center">Woody Quezada<br>(104, 81, 71)
+    </td>
+    <td align="center">80</td>
+    <td align="center">6</td>
+    <td align="center">0</td>
+    <td align="center">0</td>
+    <td align="center">80</td>
+    <td align="center" style="background-color:red !important;">[ 6 ]</td>
+    <td align="center" class="table-warning">13.33</td>
+    </tr>
+     <tr bgcolor="#FFFFFF">
+          <td align="center">10.</td>
+    <td align="center">Ryan Nuss<br>(79, 65, 59)
+    </td>
+    <td align="center">271</td>
+    <td align="center">21</td>
+    <td align="center">0</td>
+    <td align="center">0</td>
+    <td align="center">271</td>
+    <td align="center" style="background-color: !important;"> 21 </td>
+    <td align="center" class="table-warning">12.90</td>
+    </tr>
+     <tr bgcolor="#FFFFFF">
+          <td align="center">11.</td>
+    <td align="center">Zach Solon<br>(68, 58, 56)
+    </td>
+    <td align="center">313</td>
+    <td align="center">25</td>
+    <td align="center">0</td>
+    <td align="center">0</td>
+    <td align="center">313</td>
+    <td align="center" style="background-color: !important;"> 25 </td>
+    <td align="center" class="table-warning">12.52</td>
+    </tr>
+     <tr bgcolor="#FFFFFF">
+          <td align="center">12.</td>
+    <td align="center">Zack Nelson<br>(58, 56, 70)
+    </td>
+    <td align="center">311</td>
+    <td align="center">26</td>
+    <td align="center">0</td>
+    <td align="center">0</td>
+    <td align="center">311</td>
+    <td align="center" style="background-color: !important;"> 26 </td>
+    <td align="center" class="table-warning">11.96</td>
+    </tr>
+     <tr bgcolor="#FFFFFF">
+          <td align="center">13.</td>
+    <td align="center">Robert Gomez<br>(39, 46, 55)
+    </td>
+    <td align="center">273</td>
+    <td align="center">24</td>
+    <td align="center">0</td>
+    <td align="center">0</td>
+    <td align="center">273</td>
+    <td align="center" style="background-color: !important;"> 24 </td>
+    <td align="center" class="table-warning">11.38</td>
+    </tr>
+     <tr bgcolor="#FFFFFF">
+          <td align="center">14.</td>
+    <td align="center">Chris McNeal<br>(46, 52, 51)
+    </td>
+    <td align="center">193</td>
+    <td align="center">17</td>
+    <td align="center">0</td>
+    <td align="center">0</td>
+    <td align="center">193</td>
+    <td align="center" style="background-color:red !important;">[ 17 ]</td>
+    <td align="center" class="table-warning">11.35</td>
+    </tr>
+     <tr bgcolor="#FFFFFF">
+          <td align="center">15.</td>
+    <td align="center">Evan Galperin<br>(78, 73, 70)
+    </td>
+    <td align="center">282</td>
+    <td align="center">25</td>
+    <td align="center">0</td>
+    <td align="center">0</td>
+    <td align="center">282</td>
+    <td align="center" style="background-color: !important;"> 25 </td>
+    <td align="center" class="table-warning">11.28</td>
+    </tr>
+     <tr bgcolor="#FFFFFF">
+          <td align="center">16.</td>
+    <td align="center">Austin Trail<br>(50, 29, 41)
+    </td>
+    <td align="center">266</td>
+    <td align="center">24</td>
+    <td align="center">0</td>
+    <td align="center">0</td>
+    <td align="center">266</td>
+    <td align="center" style="background-color: !important;"> 24 </td>
+    <td align="center" class="table-warning">11.08</td>
+    </tr>
+     <tr bgcolor="#FFFFFF">
+          <td align="center">17.</td>
+    <td align="center">Scotty Mullins, Jr.<br>(103, 71, 71)
+    </td>
+    <td align="center">299</td>
+    <td align="center">27</td>
+    <td align="center">0</td>
+    <td align="center">0</td>
+    <td align="center">299</td>
+    <td align="center" style="background-color: !important;"> 27 </td>
+    <td align="center" class="table-warning">11.07</td>
+    </tr>
+     <tr bgcolor="#FFFFFF">
+          <td align="center">18.</td>
+    <td align="center">Adam DeLaPena<br>(25, 36, 31)
+    </td>
+    <td align="center">264</td>
+    <td align="center">24</td>
+    <td align="center">0</td>
+    <td align="center">0</td>
+    <td align="center">264</td>
+    <td align="center" style="background-color: !important;"> 24 </td>
+    <td align="center" class="table-warning">11.00</td>
+    </tr>
+     <tr bgcolor="#FFFFFF">
+          <td align="center">19.</td>
+    <td align="center">Doug Conry<br>(92, 76, 84)
+    </td>
+    <td align="center">248</td>
+    <td align="center">23</td>
+    <td align="center">0</td>
+    <td align="center">0</td>
+    <td align="center">248</td>
+    <td align="center" style="background-color: !important;"> 23 </td>
+    <td align="center" class="table-warning">10.78</td>
+    </tr>
+     <tr bgcolor="#FFFFFF">
+          <td align="center">20.</td>
+    <td align="center">Ed Kiefer<br>(71, 61, 53)
+    </td>
+    <td align="center">129</td>
+    <td align="center">12</td>
+    <td align="center">0</td>
+    <td align="center">0</td>
+    <td align="center">129</td>
+    <td align="center" style="background-color:red !important;">[ 12 ]</td>
+    <td align="center" class="table-warning">10.75</td>
+    </tr>
+     <tr bgcolor="#FFFFFF">
+          <td align="center">21.</td>
+    <td align="center">Oskar Saks<br>(83, 80, 73)
+    </td>
+    <td align="center">32</td>
+    <td align="center">3</td>
+    <td align="center">0</td>
+    <td align="center">0</td>
+    <td align="center">32</td>
+    <td align="center" style="background-color:red !important;">[ 3 ]</td>
+    <td align="center" class="table-warning">10.67</td>
+    </tr>
+     <tr bgcolor="#FFFFFF">
+          <td align="center">22.</td>
+    <td align="center">Curtis Rose<br>(44, 57, 50)
+    </td>
+    <td align="center">32</td>
+    <td align="center">3</td>
+    <td align="center">0</td>
+    <td align="center">0</td>
+    <td align="center">32</td>
+    <td align="center" style="background-color:red !important;">[ 3 ]</td>
+    <td align="center" class="table-warning">10.67</td>
+    </tr>
+     <tr bgcolor="#FFFFFF">
+          <td align="center">23.</td>
+    <td align="center">Sam Trojanovich<br>(104, 85, 85)
+    </td>
+    <td align="center">85</td>
+    <td align="center">8</td>
+    <td align="center">0</td>
+    <td align="center">0</td>
+    <td align="center">85</td>
+    <td align="center" style="background-color:red !important;">[ 8 ]</td>
+    <td align="center" class="table-warning">10.63</td>
+    </tr>
+     <tr bgcolor="#FFFFFF">
+          <td align="center">24.</td>
+    <td align="center">Peter Huettner<br>(65, 58, 52)
+    </td>
+    <td align="center">201</td>
+    <td align="center">19</td>
+    <td align="center">0</td>
+    <td align="center">0</td>
+    <td align="center">201</td>
+    <td align="center" style="background-color:red !important;">[ 19 ]</td>
+    <td align="center" class="table-warning">10.58</td>
+    </tr>
+     <tr bgcolor="#FFFFFF">
+          <td align="center">25.</td>
+    <td align="center">Katherine Plavnick<br>(67, 63, 57)
+    </td>
+    <td align="center">127</td>
+    <td align="center">12</td>
+    <td align="center">0</td>
+    <td align="center">0</td>
+    <td align="center">127</td>
+    <td align="center" style="background-color:red !important;">[ 12 ]</td>
+    <td align="center" class="table-warning">10.58</td>
+    </tr>
+     <tr bgcolor="#FFFFFF">
+          <td align="center">26.</td>
+    <td align="center">April Erfman<br>(87, 85, 78)
+    </td>
+    <td align="center">189</td>
+    <td align="center">18</td>
+    <td align="center">0</td>
+    <td align="center">0</td>
+    <td align="center">189</td>
+    <td align="center" style="background-color:red !important;">[ 18 ]</td>
+    <td align="center" class="table-warning">10.50</td>
+    </tr>
+     <tr bgcolor="#FFFFFF">
+          <td align="center">27.</td>
+    <td align="center">Pedro Guzman<br>(18, 33, 24)
+    </td>
+    <td align="center">283</td>
+    <td align="center">27</td>
+    <td align="center">0</td>
+    <td align="center">0</td>
+    <td align="center">283</td>
+    <td align="center" style="background-color: !important;"> 27 </td>
+    <td align="center" class="table-warning">10.48</td>
+    </tr>
+     <tr bgcolor="#FFFFFF">
+          <td align="center">28.</td>
+    <td align="center">Taylor Wolf<br>(104, 77, 81)
+    </td>
+    <td align="center">228</td>
+    <td align="center">22</td>
+    <td align="center">0</td>
+    <td align="center">0</td>
+    <td align="center">228</td>
+    <td align="center" style="background-color: !important;"> 22 </td>
+    <td align="center" class="table-warning">10.36</td>
+    </tr>
+     <tr bgcolor="#FFFFFF">
+          <td align="center">29.</td>
+    <td align="center">Tyler Oldefest<br>(63, 64, 50)
+    </td>
+    <td align="center">176</td>
+    <td align="center">17</td>
+    <td align="center">0</td>
+    <td align="center">0</td>
+    <td align="center">176</td>
+    <td align="center" style="background-color:red !important;">[ 17 ]</td>
+    <td align="center" class="table-warning">10.35</td>
+    </tr>
+     <tr bgcolor="#FFFFFF">
+          <td align="center">30.</td>
+    <td align="center">L d Mack<br>(72, 65, 61)
+    </td>
+    <td align="center">31</td>
+    <td align="center">3</td>
+    <td align="center">0</td>
+    <td align="center">0</td>
+    <td align="center">31</td>
+    <td align="center" style="background-color:red !important;">[ 3 ]</td>
+    <td align="center" class="table-warning">10.33</td>
+    </tr>
+     <tr bgcolor="#FFFFFF">
+          <td align="center">31.</td>
+    <td align="center">Bryan Nguyen<br>(102, 102, 86)
+    </td>
+    <td align="center">31</td>
+    <td align="center">3</td>
+    <td align="center">0</td>
+    <td align="center">0</td>
+    <td align="center">31</td>
+    <td align="center" style="background-color:red !important;">[ 3 ]</td>
+    <td align="center" class="table-warning">10.33</td>
+    </tr>
+     <tr bgcolor="#FFFFFF">
+          <td align="center">32.</td>
+    <td align="center">Dan Pizzillo<br>(86, 65, 68)
+    </td>
+    <td align="center">268</td>
+    <td align="center">26</td>
+    <td align="center">0</td>
+    <td align="center">0</td>
+    <td align="center">268</td>
+    <td align="center" style="background-color: !important;"> 26 </td>
+    <td align="center" class="table-warning">10.31</td>
+    </tr>
+     <tr bgcolor="#FFFFFF">
+          <td align="center">33.</td>
+    <td align="center">Gustaf Friberg<br>(109, 97, 105)
+    </td>
+    <td align="center">226</td>
+    <td align="center">22</td>
+    <td align="center">0</td>
+    <td align="center">0</td>
+    <td align="center">226</td>
+    <td align="center" style="background-color: !important;"> 22 </td>
+    <td align="center" class="table-warning">10.27</td>
+    </tr>
+     <tr bgcolor="#FFFFFF">
+          <td align="center">34.</td>
+    <td align="center">Anthony Miller<br>(101, 75, 68)
+    </td>
+    <td align="center">183</td>
+    <td align="center">18</td>
+    <td align="center">0</td>
+    <td align="center">0</td>
+    <td align="center">183</td>
+    <td align="center" style="background-color:red !important;">[ 18 ]</td>
+    <td align="center" class="table-warning">10.17</td>
+    </tr>
+     <tr bgcolor="#FFFFFF">
+          <td align="center">35.</td>
+    <td align="center">Collin Riss<br>(51, 56, 48)
+    </td>
+    <td align="center">71</td>
+    <td align="center">7</td>
+    <td align="center">0</td>
+    <td align="center">0</td>
+    <td align="center">71</td>
+    <td align="center" style="background-color:red !important;">[ 7 ]</td>
+    <td align="center" class="table-warning">10.14</td>
+    </tr>
+     <tr bgcolor="#FFFFFF">
+          <td align="center">36.</td>
+    <td align="center">AJ Chase<br>(84, 69, 57)
+    </td>
+    <td align="center">212</td>
+    <td align="center">21</td>
+    <td align="center">0</td>
+    <td align="center">0</td>
+    <td align="center">212</td>
+    <td align="center" style="background-color: !important;"> 21 </td>
+    <td align="center" class="table-warning">10.10</td>
+    </tr>
+     <tr bgcolor="#FFFFFF">
+          <td align="center">37.</td>
+    <td align="center">Stephie Ford<br>(61, 57, 55)
+    </td>
+    <td align="center">30</td>
+    <td align="center">3</td>
+    <td align="center">0</td>
+    <td align="center">0</td>
+    <td align="center">30</td>
+    <td align="center" style="background-color:red !important;">[ 3 ]</td>
+    <td align="center" class="table-warning">10.00</td>
+    </tr>
+     <tr bgcolor="#FFFFFF">
+          <td align="center">38.</td>
+    <td align="center">Michael McMinn<br>(91, 74, 69)
+    </td>
+    <td align="center">190</td>
+    <td align="center">19</td>
+    <td align="center">0</td>
+    <td align="center">0</td>
+    <td align="center">190</td>
+    <td align="center" style="background-color:red !important;">[ 19 ]</td>
+    <td align="center" class="table-warning">10.00</td>
+    </tr>
+     <tr bgcolor="#FFFFFF">
+          <td align="center">39.</td>
+    <td align="center">Kyle Rupprecht<br>(97, 81, 79)
+    </td>
+    <td align="center">259</td>
+    <td align="center">26</td>
+    <td align="center">0</td>
+    <td align="center">0</td>
+    <td align="center">259</td>
+    <td align="center" style="background-color: !important;"> 26 </td>
+    <td align="center" class="table-warning">9.96</td>
+    </tr>
+     <tr bgcolor="#FFFFFF">
+          <td align="center">40.</td>
+    <td align="center">Vanessa Davila<br>(49, 38, 37)
+    </td>
+    <td align="center">217</td>
+    <td align="center">22</td>
+    <td align="center">0</td>
+    <td align="center">0</td>
+    <td align="center">217</td>
+    <td align="center" style="background-color: !important;"> 22 </td>
+    <td align="center" class="table-warning">9.86</td>
+    </tr>
+     <tr bgcolor="#FFFFFF">
+          <td align="center">41.</td>
+    <td align="center">Chris Lewe<br>(84, 75, 71)
+    </td>
+    <td align="center">176</td>
+    <td align="center">18</td>
+    <td align="center">0</td>
+    <td align="center">0</td>
+    <td align="center">176</td>
+    <td align="center" style="background-color:red !important;">[ 18 ]</td>
+    <td align="center" class="table-warning">9.78</td>
+    </tr>
+     <tr bgcolor="#FFFFFF">
+          <td align="center">42.</td>
+    <td align="center">John Baca<br>(79, 73, 67)
+    </td>
+    <td align="center">243</td>
+    <td align="center">25</td>
+    <td align="center">0</td>
+    <td align="center">0</td>
+    <td align="center">243</td>
+    <td align="center" style="background-color: !important;"> 25 </td>
+    <td align="center" class="table-warning">9.72</td>
+    </tr>
+     <tr bgcolor="#FFFFFF">
+          <td align="center">43.</td>
+    <td align="center">Jamos Purtill<br>(58, 64, 57)
+    </td>
+    <td align="center">29</td>
+    <td align="center">3</td>
+    <td align="center">0</td>
+    <td align="center">0</td>
+    <td align="center">29</td>
+    <td align="center" style="background-color:red !important;">[ 3 ]</td>
+    <td align="center" class="table-warning">9.67</td>
+    </tr>
+     <tr bgcolor="#FFFFFF">
+          <td align="center">44.</td>
+    <td align="center">Tony Caballeros<br>(33, 63, 39)
+    </td>
+    <td align="center">58</td>
+    <td align="center">6</td>
+    <td align="center">0</td>
+    <td align="center">0</td>
+    <td align="center">58</td>
+    <td align="center" style="background-color:red !important;">[ 6 ]</td>
+    <td align="center" class="table-warning">9.67</td>
+    </tr>
+     <tr bgcolor="#FFFFFF">
+          <td align="center">45.</td>
+    <td align="center">Seiji Nagata<br>(35, 20, 32)
+    </td>
+    <td align="center">234</td>
+    <td align="center">25</td>
+    <td align="center">0</td>
+    <td align="center">0</td>
+    <td align="center">234</td>
+    <td align="center" style="background-color: !important;"> 25 </td>
+    <td align="center" class="table-warning">9.36</td>
+    </tr>
+     <tr bgcolor="#FFFFFF">
+          <td align="center">46.</td>
+    <td align="center">Russ Green<br>(33, 38, 36)
+    </td>
+    <td align="center">84</td>
+    <td align="center">9</td>
+    <td align="center">0</td>
+    <td align="center">0</td>
+    <td align="center">84</td>
+    <td align="center" style="background-color:red !important;">[ 9 ]</td>
+    <td align="center" class="table-warning">9.33</td>
+    </tr>
+     <tr bgcolor="#FFFFFF">
+          <td align="center">47.</td>
+    <td align="center">Hector Cisneros<br>(95, 80, 77)
+    </td>
+    <td align="center">184</td>
+    <td align="center">20</td>
+    <td align="center">0</td>
+    <td align="center">0</td>
+    <td align="center">184</td>
+    <td align="center" style="background-color:red !important;">[ 20 ]</td>
+    <td align="center" class="table-warning">9.20</td>
+    </tr>
+     <tr bgcolor="#FFFFFF">
+          <td align="center">48.</td>
+    <td align="center">Steve Hoffenberg<br>(64, 64, 60)
+    </td>
+    <td align="center">46</td>
+    <td align="center">5</td>
+    <td align="center">0</td>
+    <td align="center">0</td>
+    <td align="center">46</td>
+    <td align="center" style="background-color:red !important;">[ 5 ]</td>
+    <td align="center" class="table-warning">9.20</td>
+    </tr>
+     <tr bgcolor="#FFFFFF">
+          <td align="center">49.</td>
+    <td align="center">Ben Riddle<br>(50, 45, 44)
+    </td>
+    <td align="center">192</td>
+    <td align="center">21</td>
+    <td align="center">0</td>
+    <td align="center">0</td>
+    <td align="center">192</td>
+    <td align="center" style="background-color: !important;"> 21 </td>
+    <td align="center" class="table-warning">9.14</td>
+    </tr>
+     <tr bgcolor="#FFFFFF">
+          <td align="center">50.</td>
+    <td align="center">Kathy Crump<br>(74, 63, 69)
+    </td>
+    <td align="center">190</td>
+    <td align="center">21</td>
+    <td align="center">0</td>
+    <td align="center">0</td>
+    <td align="center">190</td>
+    <td align="center" style="background-color: !important;"> 21 </td>
+    <td align="center" class="table-warning">9.05</td>
+    </tr>
+     <tr bgcolor="#FFFFFF">
+          <td align="center">51.</td>
+    <td align="center">Adriana Vega<br>(62, 63, 51)
+    </td>
+    <td align="center">206</td>
+    <td align="center">23</td>
+    <td align="center">0</td>
+    <td align="center">0</td>
+    <td align="center">206</td>
+    <td align="center" style="background-color: !important;"> 23 </td>
+    <td align="center" class="table-warning">8.96</td>
+    </tr>
+     <tr bgcolor="#FFFFFF">
+          <td align="center">52.</td>
+    <td align="center">John Gaborek<br>(62, 58, 57)
+    </td>
+    <td align="center">161</td>
+    <td align="center">18</td>
+    <td align="center">0</td>
+    <td align="center">0</td>
+    <td align="center">161</td>
+    <td align="center" style="background-color:red !important;">[ 18 ]</td>
+    <td align="center" class="table-warning">8.94</td>
+    </tr>
+     <tr bgcolor="#FFFFFF">
+          <td align="center">53.</td>
+    <td align="center">Bradley Patrick<br>(92, 89, 87)
+    </td>
+    <td align="center">151</td>
+    <td align="center">17</td>
+    <td align="center">0</td>
+    <td align="center">0</td>
+    <td align="center">151</td>
+    <td align="center" style="background-color:red !important;">[ 17 ]</td>
+    <td align="center" class="table-warning">8.88</td>
+    </tr>
+     <tr bgcolor="#FFFFFF">
+          <td align="center">54.</td>
+    <td align="center">Matthew Winfield<br>(123, 119, 108)
+    </td>
+    <td align="center">87</td>
+    <td align="center">10</td>
+    <td align="center">0</td>
+    <td align="center">0</td>
+    <td align="center">87</td>
+    <td align="center" style="background-color:red !important;">[ 10 ]</td>
+    <td align="center" class="table-warning">8.70</td>
+    </tr>
+     <tr bgcolor="#FFFFFF">
+          <td align="center">55.</td>
+    <td align="center">Raechel Purtill<br>(28, 38, 36)
+    </td>
+    <td align="center">182</td>
+    <td align="center">21</td>
+    <td align="center">0</td>
+    <td align="center">0</td>
+    <td align="center">182</td>
+    <td align="center" style="background-color: !important;"> 21 </td>
+    <td align="center" class="table-warning">8.67</td>
+    </tr>
+     <tr bgcolor="#FFFFFF">
+          <td align="center">56.</td>
+    <td align="center">Chris Foster<br>(86, 90, 79)
+    </td>
+    <td align="center">190</td>
+    <td align="center">22</td>
+    <td align="center">0</td>
+    <td align="center">0</td>
+    <td align="center">190</td>
+    <td align="center" style="background-color: !important;"> 22 </td>
+    <td align="center" class="table-warning">8.64</td>
+    </tr>
+     <tr bgcolor="#FFFFFF">
+          <td align="center">57.</td>
+    <td align="center">Joe Gray<br>(40, 49, 55)
+    </td>
+    <td align="center">112</td>
+    <td align="center">13</td>
+    <td align="center">0</td>
+    <td align="center">0</td>
+    <td align="center">112</td>
+    <td align="center" style="background-color:red !important;">[ 13 ]</td>
+    <td align="center" class="table-warning">8.62</td>
+    </tr>
+     <tr bgcolor="#FFFFFF">
+          <td align="center">58.</td>
+    <td align="center">Pendleton Than<br>(92, 76, 79)
+    </td>
+    <td align="center">129</td>
+    <td align="center">15</td>
+    <td align="center">0</td>
+    <td align="center">0</td>
+    <td align="center">129</td>
+    <td align="center" style="background-color:red !important;">[ 15 ]</td>
+    <td align="center" class="table-warning">8.60</td>
+    </tr>
+     <tr bgcolor="#FFFFFF">
+          <td align="center">59.</td>
+    <td align="center">Josh Messmore<br>(100, 65, 72)
+    </td>
+    <td align="center">189</td>
+    <td align="center">22</td>
+    <td align="center">0</td>
+    <td align="center">0</td>
+    <td align="center">189</td>
+    <td align="center" style="background-color: !important;"> 22 </td>
+    <td align="center" class="table-warning">8.59</td>
+    </tr>
+     <tr bgcolor="#FFFFFF">
+          <td align="center">60.</td>
+    <td align="center">Kurt Wiebe<br>(38, 50, 37)
+    </td>
+    <td align="center">223</td>
+    <td align="center">26</td>
+    <td align="center">0</td>
+    <td align="center">0</td>
+    <td align="center">223</td>
+    <td align="center" style="background-color: !important;"> 26 </td>
+    <td align="center" class="table-warning">8.58</td>
+    </tr>
+     <tr bgcolor="#FFFFFF">
+          <td align="center">61.</td>
+    <td align="center">Cory Conrad<br>(77, 59, 69)
+    </td>
+    <td align="center">128</td>
+    <td align="center">15</td>
+    <td align="center">0</td>
+    <td align="center">0</td>
+    <td align="center">128</td>
+    <td align="center" style="background-color:red !important;">[ 15 ]</td>
+    <td align="center" class="table-warning">8.53</td>
+    </tr>
+     <tr bgcolor="#FFFFFF">
+          <td align="center">62.</td>
+    <td align="center">Yogi Gautam<br>(47, 45, 34)
+    </td>
+    <td align="center">17</td>
+    <td align="center">2</td>
+    <td align="center">0</td>
+    <td align="center">0</td>
+    <td align="center">17</td>
+    <td align="center" style="background-color:red !important;">[ 2 ]</td>
+    <td align="center" class="table-warning">8.50</td>
+    </tr>
+     <tr bgcolor="#FFFFFF">
+          <td align="center">63.</td>
+    <td align="center">Alana Cambell<br>(46, 37, 40)
+    </td>
+    <td align="center">17</td>
+    <td align="center">2</td>
+    <td align="center">0</td>
+    <td align="center">0</td>
+    <td align="center">17</td>
+    <td align="center" style="background-color:red !important;">[ 2 ]</td>
+    <td align="center" class="table-warning">8.50</td>
+    </tr>
+     <tr bgcolor="#FFFFFF">
+          <td align="center">64.</td>
+    <td align="center">Robin Turlely<br>(42, 39, 56)
+    </td>
+    <td align="center">42</td>
+    <td align="center">5</td>
+    <td align="center">0</td>
+    <td align="center">0</td>
+    <td align="center">42</td>
+    <td align="center" style="background-color:red !important;">[ 5 ]</td>
+    <td align="center" class="table-warning">8.40</td>
+    </tr>
+     <tr bgcolor="#FFFFFF">
+          <td align="center">65.</td>
+    <td align="center">Ryan Galitz<br>(37, 53, 56)
+    </td>
+    <td align="center">209</td>
+    <td align="center">25</td>
+    <td align="center">0</td>
+    <td align="center">0</td>
+    <td align="center">209</td>
+    <td align="center" style="background-color: !important;"> 25 </td>
+    <td align="center" class="table-warning">8.36</td>
+    </tr>
+     <tr bgcolor="#FFFFFF">
+          <td align="center">66.</td>
+    <td align="center">Geoff Quezada<br>(119, 102, 108)
+    </td>
+    <td align="center">141</td>
+    <td align="center">17</td>
+    <td align="center">0</td>
+    <td align="center">0</td>
+    <td align="center">141</td>
+    <td align="center" style="background-color:red !important;">[ 17 ]</td>
+    <td align="center" class="table-warning">8.29</td>
+    </tr>
+     <tr bgcolor="#FFFFFF">
+          <td align="center">67.</td>
+    <td align="center">Linda Andrews<br>(56, 61, 60)
+    </td>
+    <td align="center">66</td>
+    <td align="center">8</td>
+    <td align="center">0</td>
+    <td align="center">0</td>
+    <td align="center">66</td>
+    <td align="center" style="background-color:red !important;">[ 8 ]</td>
+    <td align="center" class="table-warning">8.25</td>
+    </tr>
+     <tr bgcolor="#FFFFFF">
+          <td align="center">68.</td>
+    <td align="center">Leanetta Malone<br>(27, 40, 27)
+    </td>
+    <td align="center">41</td>
+    <td align="center">5</td>
+    <td align="center">0</td>
+    <td align="center">0</td>
+    <td align="center">41</td>
+    <td align="center" style="background-color:red !important;">[ 5 ]</td>
+    <td align="center" class="table-warning">8.20</td>
+    </tr>
+     <tr bgcolor="#FFFFFF">
+          <td align="center">69.</td>
+    <td align="center">Evan Niu<br>(35, 58, 44)
+    </td>
+    <td align="center">82</td>
+    <td align="center">10</td>
+    <td align="center">0</td>
+    <td align="center">0</td>
+    <td align="center">82</td>
+    <td align="center" style="background-color:red !important;">[ 10 ]</td>
+    <td align="center" class="table-warning">8.20</td>
+    </tr>
+     <tr bgcolor="#FFFFFF">
+          <td align="center">70.</td>
+    <td align="center">Shon Oldefest<br>(34, 39, 40)
+    </td>
+    <td align="center">73</td>
+    <td align="center">9</td>
+    <td align="center">0</td>
+    <td align="center">0</td>
+    <td align="center">73</td>
+    <td align="center" style="background-color:red !important;">[ 9 ]</td>
+    <td align="center" class="table-warning">8.11</td>
+    </tr>
+     <tr bgcolor="#FFFFFF">
+          <td align="center">71.</td>
+    <td align="center">George Hoffman<br>(59, 69, 56)
+    </td>
+    <td align="center">176</td>
+    <td align="center">22</td>
+    <td align="center">0</td>
+    <td align="center">0</td>
+    <td align="center">176</td>
+    <td align="center" style="background-color: !important;"> 22 </td>
+    <td align="center" class="table-warning">8.00</td>
+    </tr>
+     <tr bgcolor="#FFFFFF">
+          <td align="center">72.</td>
+    <td align="center">Olman Quiros<br>(78, 84, 89)
+    </td>
+    <td align="center">72</td>
+    <td align="center">9</td>
+    <td align="center">0</td>
+    <td align="center">0</td>
+    <td align="center">72</td>
+    <td align="center" style="background-color:red !important;">[ 9 ]</td>
+    <td align="center" class="table-warning">8.00</td>
+    </tr>
+     <tr bgcolor="#FFFFFF">
+          <td align="center">73.</td>
+    <td align="center">Scott Williamson<br>(66, 68, 61)
+    </td>
+    <td align="center">126</td>
+    <td align="center">16</td>
+    <td align="center">0</td>
+    <td align="center">0</td>
+    <td align="center">126</td>
+    <td align="center" style="background-color:red !important;">[ 16 ]</td>
+    <td align="center" class="table-warning">7.88</td>
+    </tr>
+     <tr bgcolor="#FFFFFF">
+          <td align="center">74.</td>
+    <td align="center">James Bennett<br>(91, 74, 73)
+    </td>
+    <td align="center">38</td>
+    <td align="center">5</td>
+    <td align="center">0</td>
+    <td align="center">0</td>
+    <td align="center">38</td>
+    <td align="center" style="background-color:red !important;">[ 5 ]</td>
+    <td align="center" class="table-warning">7.60</td>
+    </tr>
+     <tr bgcolor="#FFFFFF">
+          <td align="center">75.</td>
+    <td align="center">Riley Yermasek<br>(18, 34, 32)
+    </td>
+    <td align="center">98</td>
+    <td align="center">13</td>
+    <td align="center">0</td>
+    <td align="center">0</td>
+    <td align="center">98</td>
+    <td align="center" style="background-color:red !important;">[ 13 ]</td>
+    <td align="center" class="table-warning">7.54</td>
+    </tr>
+     <tr bgcolor="#FFFFFF">
+          <td align="center">76.</td>
+    <td align="center">Danny Malone<br>(74, 57, 55)
+    </td>
+    <td align="center">119</td>
+    <td align="center">16</td>
+    <td align="center">0</td>
+    <td align="center">0</td>
+    <td align="center">119</td>
+    <td align="center" style="background-color:red !important;">[ 16 ]</td>
+    <td align="center" class="table-warning">7.44</td>
+    </tr>
+     <tr bgcolor="#FFFFFF">
+          <td align="center">77.</td>
+    <td align="center">Nick Fiore<br>(84, 74, 75)
+    </td>
+    <td align="center">37</td>
+    <td align="center">5</td>
+    <td align="center">0</td>
+    <td align="center">0</td>
+    <td align="center">37</td>
+    <td align="center" style="background-color:red !important;">[ 5 ]</td>
+    <td align="center" class="table-warning">7.40</td>
+    </tr>
+     <tr bgcolor="#FFFFFF">
+          <td align="center">78.</td>
+    <td align="center">Adam Lombardi<br>(99, 82, 78)
+    </td>
+    <td align="center">37</td>
+    <td align="center">5</td>
+    <td align="center">0</td>
+    <td align="center">0</td>
+    <td align="center">37</td>
+    <td align="center" style="background-color:red !important;">[ 5 ]</td>
+    <td align="center" class="table-warning">7.40</td>
+    </tr>
+     <tr bgcolor="#FFFFFF">
+          <td align="center">79.</td>
+    <td align="center">Bobby Neues<br>(103, 104, 95)
+    </td>
+    <td align="center">37</td>
+    <td align="center">5</td>
+    <td align="center">0</td>
+    <td align="center">0</td>
+    <td align="center">37</td>
+    <td align="center" style="background-color:red !important;">[ 5 ]</td>
+    <td align="center" class="table-warning">7.40</td>
+    </tr>
+     <tr bgcolor="#FFFFFF">
+          <td align="center">80.</td>
+    <td align="center">Anna Cusic<br>(74, 55, 59)
+    </td>
+    <td align="center">37</td>
+    <td align="center">5</td>
+    <td align="center">0</td>
+    <td align="center">0</td>
+    <td align="center">37</td>
+    <td align="center" style="background-color:red !important;">[ 5 ]</td>
+    <td align="center" class="table-warning">7.40</td>
+    </tr>
+     <tr bgcolor="#FFFFFF">
+          <td align="center">81.</td>
+    <td align="center">Jose Ramirez<br>(95, 82, 80)
+    </td>
+    <td align="center">88</td>
+    <td align="center">12</td>
+    <td align="center">0</td>
+    <td align="center">0</td>
+    <td align="center">88</td>
+    <td align="center" style="background-color:red !important;">[ 12 ]</td>
+    <td align="center" class="table-warning">7.33</td>
+    </tr>
+     <tr bgcolor="#FFFFFF">
+          <td align="center">82.</td>
+    <td align="center">Nathan Carroll<br>(56, 62, 64)
+    </td>
+    <td align="center">130</td>
+    <td align="center">18</td>
+    <td align="center">0</td>
+    <td align="center">0</td>
+    <td align="center">130</td>
+    <td align="center" style="background-color:red !important;">[ 18 ]</td>
+    <td align="center" class="table-warning">7.22</td>
+    </tr>
+     <tr bgcolor="#FFFFFF">
+          <td align="center">83.</td>
+    <td align="center">Josh Miller<br>(106, 76, 82)
+    </td>
+    <td align="center">105</td>
+    <td align="center">15</td>
+    <td align="center">0</td>
+    <td align="center">0</td>
+    <td align="center">105</td>
+    <td align="center" style="background-color:red !important;">[ 15 ]</td>
+    <td align="center" class="table-warning">7.00</td>
+    </tr>
+     <tr bgcolor="#FFFFFF">
+          <td align="center">84.</td>
+    <td align="center">Shannon Mooney<br>(13, 24, 30)
+    </td>
+    <td align="center">150</td>
+    <td align="center">22</td>
+    <td align="center">0</td>
+    <td align="center">0</td>
+    <td align="center">150</td>
+    <td align="center" style="background-color: !important;"> 22 </td>
+    <td align="center" class="table-warning">6.82</td>
+    </tr>
+     <tr bgcolor="#FFFFFF">
+          <td align="center">85.</td>
+    <td align="center">Aaron Erfman<br>(87, 83, 85)
+    </td>
+    <td align="center">162</td>
+    <td align="center">24</td>
+    <td align="center">0</td>
+    <td align="center">0</td>
+    <td align="center">162</td>
+    <td align="center" style="background-color: !important;"> 24 </td>
+    <td align="center" class="table-warning">6.75</td>
+    </tr>
+     <tr bgcolor="#FFFFFF">
+          <td align="center">86.</td>
+    <td align="center">Dennis Houman<br>(66, 63, 68)
+    </td>
+    <td align="center">40</td>
+    <td align="center">6</td>
+    <td align="center">0</td>
+    <td align="center">0</td>
+    <td align="center">40</td>
+    <td align="center" style="background-color:red !important;">[ 6 ]</td>
+    <td align="center" class="table-warning">6.67</td>
+    </tr>
+     <tr bgcolor="#FFFFFF">
+          <td align="center">87.</td>
+    <td align="center">Jordan Barker<br>(100, 93, 98)
+    </td>
+    <td align="center">20</td>
+    <td align="center">3</td>
+    <td align="center">0</td>
+    <td align="center">0</td>
+    <td align="center">20</td>
+    <td align="center" style="background-color:red !important;">[ 3 ]</td>
+    <td align="center" class="table-warning">6.67</td>
+    </tr>
+     <tr bgcolor="#FFFFFF">
+          <td align="center">88.</td>
+    <td align="center">Dan Williams<br>(74, 77, 73)
+    </td>
+    <td align="center">40</td>
+    <td align="center">6</td>
+    <td align="center">0</td>
+    <td align="center">0</td>
+    <td align="center">40</td>
+    <td align="center" style="background-color:red !important;">[ 6 ]</td>
+    <td align="center" class="table-warning">6.67</td>
+    </tr>
+     <tr bgcolor="#FFFFFF">
+          <td align="center">89.</td>
+    <td align="center">Marius Gessner<br>(33, 41, 44)
+    </td>
+    <td align="center">32</td>
+    <td align="center">5</td>
+    <td align="center">0</td>
+    <td align="center">0</td>
+    <td align="center">32</td>
+    <td align="center" style="background-color:red !important;">[ 5 ]</td>
+    <td align="center" class="table-warning">6.40</td>
+    </tr>
+     <tr bgcolor="#FFFFFF">
+          <td align="center">90.</td>
+    <td align="center">Scott Trail<br>(9, 36, 32)
+    </td>
+    <td align="center">72</td>
+    <td align="center">12</td>
+    <td align="center">0</td>
+    <td align="center">0</td>
+    <td align="center">72</td>
+    <td align="center" style="background-color:red !important;">[ 12 ]</td>
+    <td align="center" class="table-warning">6.00</td>
+    </tr>
+     <tr bgcolor="#FFFFFF">
+          <td align="center">91.</td>
+    <td align="center">Shelly Dempsey<br>(20, 33, 36)
+    </td>
+    <td align="center">6</td>
+    <td align="center">1</td>
+    <td align="center">0</td>
+    <td align="center">0</td>
+    <td align="center">6</td>
+    <td align="center" style="background-color:red !important;">[ 1 ]</td>
+    <td align="center" class="table-warning">6.00</td>
+    </tr>
+     <tr bgcolor="#FFFFFF">
+          <td align="center">92.</td>
+    <td align="center">Barbara Hanson<br>(0, 12, 13)
+    </td>
+    <td align="center">121</td>
+    <td align="center">21</td>
+    <td align="center">0</td>
+    <td align="center">0</td>
+    <td align="center">121</td>
+    <td align="center" style="background-color: !important;"> 21 </td>
+    <td align="center" class="table-warning">5.76</td>
+    </tr>
+     <tr bgcolor="#FFFFFF">
+          <td align="center">93.</td>
+    <td align="center">Mary Banning<br>(12, 28, 28)
+    </td>
+    <td align="center">22</td>
+    <td align="center">4</td>
+    <td align="center">0</td>
+    <td align="center">0</td>
+    <td align="center">22</td>
+    <td align="center" style="background-color:red !important;">[ 4 ]</td>
+    <td align="center" class="table-warning">5.50</td>
+    </tr>
+     <tr bgcolor="#FFFFFF">
+          <td align="center">94.</td>
+    <td align="center">Bryan LaVelle<br>(62, 59, 58)
+    </td>
+    <td align="center">26</td>
+    <td align="center">5</td>
+    <td align="center">0</td>
+    <td align="center">0</td>
+    <td align="center">26</td>
+    <td align="center" style="background-color:red !important;">[ 5 ]</td>
+    <td align="center" class="table-warning">5.20</td>
+    </tr>
+     <tr bgcolor="#FFFFFF">
+          <td align="center">95.</td>
+    <td align="center">Nick Puffer<br>(80, 90, 90)
+    </td>
+    <td align="center">9</td>
+    <td align="center">2</td>
+    <td align="center">0</td>
+    <td align="center">0</td>
+    <td align="center">9</td>
+    <td align="center" style="background-color:red !important;">[ 2 ]</td>
+    <td align="center" class="table-warning">4.50</td>
+    </tr>
+     <tr bgcolor="#FFFFFF">
+          <td align="center">96.</td>
+    <td align="center">Rod Ashby<br>(96, 71, 82)
+    </td>
+    <td align="center">13</td>
+    <td align="center">3</td>
+    <td align="center">0</td>
+    <td align="center">0</td>
+    <td align="center">13</td>
+    <td align="center" style="background-color:red !important;">[ 3 ]</td>
+    <td align="center" class="table-warning">4.33</td>
+    </tr>
+     <tr bgcolor="#FFFFFF">
+          <td align="center">97.</td>
+    <td align="center">Dalton Bartholomew<br>(29, 48, 38)
+    </td>
+    <td align="center">47</td>
+    <td align="center">12</td>
+    <td align="center">0</td>
+    <td align="center">0</td>
+    <td align="center">47</td>
+    <td align="center" style="background-color:red !important;">[ 12 ]</td>
+    <td align="center" class="table-warning">3.92</td>
+    </tr>
+     <tr bgcolor="#FFFFFF">
+          <td align="center">98.</td>
+    <td align="center">Chris Rossi<br>(56, 50, 58)
+    </td>
+    <td align="center">7</td>
+    <td align="center">2</td>
+    <td align="center">0</td>
+    <td align="center">0</td>
+    <td align="center">7</td>
+    <td align="center" style="background-color:red !important;">[ 2 ]</td>
+    <td align="center" class="table-warning">3.50</td>
+    </tr>
+     <tr bgcolor="#FFFFFF">
+          <td align="center">99.</td>
+    <td align="center">Vincent Arellano<br>(80, 70, 63)
+    </td>
+    <td align="center">13</td>
+    <td align="center">4</td>
+    <td align="center">0</td>
+    <td align="center">0</td>
+    <td align="center">13</td>
+    <td align="center" style="background-color:red !important;">[ 4 ]</td>
+    <td align="center" class="table-warning">3.25</td>
+    </tr>
+     <tr bgcolor="#FFFFFF">
+          <td align="center">100.</td>
+    <td align="center">Chad Comstock<br>(90, 90, 90)
+    </td>
+    <td align="center">3</td>
+    <td align="center">1</td>
+    <td align="center">0</td>
+    <td align="center">0</td>
+    <td align="center">3</td>
+    <td align="center" style="background-color:red !important;">[ 1 ]</td>
+    <td align="center" class="table-warning">3.00</td>
+    </tr>
+     <tr bgcolor="#FFFFFF">
+          <td align="center">101.</td>
+    <td align="center">Paul Cordova<br>(86, 65, 87)
+    </td>
+    <td align="center">3</td>
+    <td align="center">1</td>
+    <td align="center">0</td>
+    <td align="center">0</td>
+    <td align="center">3</td>
+    <td align="center" style="background-color:red !important;">[ 1 ]</td>
+    <td align="center" class="table-warning">3.00</td>
+    </tr>
+     <tr bgcolor="#FFFFFF">
+          <td align="center">102.</td>
+    <td align="center">Beau Solano<br>(98, 84, 79)
+    </td>
+    <td align="center">13</td>
+    <td align="center">5</td>
+    <td align="center">0</td>
+    <td align="center">0</td>
+    <td align="center">13</td>
+    <td align="center" style="background-color:red !important;">[ 5 ]</td>
+    <td align="center" class="table-warning">2.60</td>
+    </tr>
+     <tr bgcolor="#FFFFFF">
+          <td align="center">103.</td>
+    <td align="center">Nikki Dodge<br>(7, 18, 28)
+    </td>
+    <td align="center">2</td>
+    <td align="center">2</td>
+    <td align="center">0</td>
+    <td align="center">0</td>
+    <td align="center">2</td>
+    <td align="center" style="background-color:red !important;">[ 2 ]</td>
+    <td align="center" class="table-warning">1.00</td>
+    </tr></tbody></table></div>
+
+
+
+  </div>
+</section>
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+<br><br>
+<footer>
+  <div class="container">
+    <p>© North American Poolshooters Association</p>
+    <p style="margin-top:10px;">
+      <a href="/terms.php">Terms and Conditions</a> ·
+      <a href="/privacy.php">Privacy Policy</a>
+    </p>
+  </div>
+</footer>
+
+<script>
+  const hamburger = document.querySelector('.hamburger');
+  const nav = document.querySelector('nav');
+
+  hamburger.addEventListener('click', () => {
+    nav.classList.toggle('open');
+    hamburger.classList.toggle('active');
+  });
+
+  nav.querySelectorAll('a').forEach(link => {
+    link.addEventListener('click', () => {
+      nav.classList.remove('open');
+      hamburger.classList.remove('active');
+    });
+  });
+</script>
+
+
+</body></html>

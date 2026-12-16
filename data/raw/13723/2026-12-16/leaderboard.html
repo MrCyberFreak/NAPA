@@ -1,0 +1,872 @@
+<html lang="en"><head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="google-site-verification" content="zOdhWUXW7rHW00rvhjMUI636TfPs7T9OMZ0whgmYhTk">
+<meta name="facebook-domain-verification" content="m7hkhpkk3qoxjimfy3luxsrs977wym">
+<meta name="description" content="Home of the NAPA Pool League, the Poolshooters Tour, CueSpeed and Billiard Life.">
+<!-- Open Graph -->
+<meta property="og:title" content="NAPA - North American Poolshooters Association">
+<meta property="og:description" content="Home of the NAPA Pool League, the Poolshooters Tour, CueSpeed and Billiard Life.">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://poolshooters.com/">
+<meta property="og:image" content="https://poolshooters.com/images/poolshooters.png">
+<!-- Twitter -->
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="NAPA - North American Poolshooters Association">
+<meta name="twitter:description" content="Home of the NAPA Pool League, the Poolshooters Tour, CueSpeed and Billiard Life.">
+<meta name="twitter:image" content="https://poolshooters.com/images/poolshooters.png">
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.min.js"></script>
+<link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet">
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/4.7.0/css/font-awesome.min.css">
+<link rel="icon" href="https://poolshooters.com/logo.ico" type="image/x-icon">
+<title>Division Details</title>
+
+<style>
+:root {
+  --navy: #002664;
+  --red: #c41e3a;
+  --green: #2e8b57;
+  --light: #f8f9fa;
+  --dark: #1a1a1a;
+  --gray: #6c757d;
+}
+a {
+  color: var(--red);           /* Change this to whatever color you want */
+  text-decoration: none;       /* none | underline | overline | line-through */
+  transition: color 0.2s ease;
+}
+* { box-sizing: border-box; margin: 0; padding: 0; }
+body {
+  font-family: system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+  line-height: 1.6;
+  color: var(--dark);
+  background: #fff;
+}
+.container { max-width: 1100px; margin: 0 auto; padding: 0 20px; }
+header {
+  background: var(--navy);
+  color: white;
+  padding: 14px 0;
+  position: sticky;
+  top: 0;
+  z-index: 100;
+}
+.newsletter_container { max-width: 1100px; margin: 0 auto; padding: 0 40px; }
+header {
+  background: var(--navy);
+  color: white;
+  padding: 14px 0;
+  position: sticky;
+  top: 0;
+  z-index: 100;
+}
+.header-inner {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  position: relative;
+}
+.logo {
+  font-weight: 700;
+  font-size: 1.4rem;
+}
+
+/*.logo span { color: #e74c3c; }*/
+
+.logo span { color: #ffd700; }
+ 
+
+.logo a {
+  color: white;	
+  text-decoration: none;       /* none | underline | overline | line-through */
+}
+.btn-custom-red {
+  background-color: #BB133A;
+  border-color: #BB133A;
+  color: white;
+}
+.btn-custom-red:hover,
+.btn-custom-red:focus,
+.btn-custom-red:active {
+  background-color: #BB133A;
+  border-color: #BB133A;
+  color: white;
+}
+/* Hamburger button */
+.hamburger {
+  display: none;
+  background: none;
+  border: none;
+  cursor: pointer;
+  padding: 8px;
+  z-index: 101;
+}
+.hamburger span {
+  display: block;
+  width: 25px;
+  height: 3px;
+  background: white;
+  margin: 5px 0;
+  transition: all 0.3s ease;
+  border-radius: 2px;
+}
+.hamburger.active span:nth-child(1) {
+  transform: rotate(45deg) translate(6px, 6px);
+}
+.hamburger.active span:nth-child(2) {
+  opacity: 0;
+}
+.hamburger.active span:nth-child(3) {
+  transform: rotate(-45deg) translate(7px, -7px);
+}
+  .play-formats {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(180px, 1fr));
+    gap: 16px;
+    max-width: 900px;
+    margin: 0 auto;
+  }
+  .play-format-card {
+    background: var(--light);
+    padding: 24px 16px;
+    border-radius: 12px;
+    text-align: center;
+    border: 1px solid #eee;
+  }
+  .play-format-card a {
+  color: green;
+  text-decoration: none;
+  }
+  
+   .league-card {
+    background: var(--light);
+    padding: 24px 16px;
+    border-radius: 12px;
+    text-align: center;
+    border: 1px solid #eee;
+  } 
+  .league-card a {
+  color: #BB133E;
+  text-decoration: none;
+  }  
+  .top-formats {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(180px, 1fr));
+    gap: 16px;
+    max-width: 900px;
+    margin: 0 auto;
+  }
+   .top-card {
+    background: #BB133E;
+    padding: 24px 16px;
+    border-radius: 12px;
+    text-align: center;
+    border: 1px solid #eee;
+  } 
+  .top-card a {
+  color: #FFFFFF;
+  text-decoration: none;
+  }  
+  
+nav a {
+  color: white;
+  text-decoration: none;
+  margin-left: 22px;
+  font-weight: 500;
+  font-size: 0.95rem;
+}
+nav a:hover { opacity: 0.8; }
+
+/* Search bar under header */
+.search-bar {
+  background: #f1f3f5;
+  border-bottom: 1px solid #e0e0e0;
+  padding: 14px 0;
+}
+.search-inner {
+  display: flex;
+  gap: 16px;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: center;
+}
+.search-form {
+  display: flex;
+  align-items: center;
+  background: white;
+  border-radius: 8px;
+  overflow: hidden;
+  border: 1px solid #ddd;
+  flex: 1;
+  min-width: 240px;
+  max-width: 420px;
+}
+.search-form input {
+  flex: 1;
+  border: none;
+  padding: 12px 14px;
+  font-size: 0.95rem;
+  outline: none;
+}
+.search-form button {
+  background: var(--navy);
+  color: white;
+  border: none;
+  padding: 12px 18px;
+  cursor: pointer;
+  font-weight: 600;
+  font-size: 0.9rem;
+}
+.search-form button:hover {
+  background: #003d99;
+}
+.search-label {
+  font-size: 0.75rem;
+  color: var(--gray);
+  font-weight: 600;
+  text-transform: uppercase;
+  letter-spacing: 0.5px;
+  margin-bottom: 4px;
+  display: block;
+}
+.search-group {
+  display: flex;
+  flex-direction: column;
+  flex: 1;
+  min-width: 240px;
+  max-width: 420px;
+}
+
+.hero {
+  background: linear-gradient(135deg, var(--navy) 0%, #003d99 100%);
+  color: white;
+  padding: 90px 0 70px;
+  text-align: center;
+}
+.hero h1 {
+  font-size: 2.8rem;
+  font-weight: 800;
+  line-height: 1.2;
+  margin-bottom: 12px;
+}
+.player-count {
+  font-size: 1.6rem;
+  font-weight: 600;
+  margin: 20px 0 36px;
+  opacity: 0.95;
+}
+.player-count strong {
+  color: #ffd700;
+  font-size: 2rem;
+}
+.cta-group {
+  display: flex;
+  gap: 16px;
+  justify-content: center;
+  flex-wrap: wrap;
+}
+.btn-primary {
+  background: var(--red);
+  color: white;
+  padding: 14px 32px;
+  border-radius: 8px;
+  text-decoration: none;
+  font-weight: 700;
+  font-size: 1.05rem;
+  display: inline-block;
+}
+.btn-secondary {
+  background: transparent;
+  color: white;
+  padding: 14px 32px;
+  border-radius: 8px;
+  text-decoration: none;
+  font-weight: 600;
+  font-size: 1.05rem;
+  border: 2px solid white;
+  display: inline-block;
+}
+section { padding: 70px 0; }
+h2 {
+  font-size: 2.1rem;
+  text-align: center;
+  margin-bottom: 10px;
+  color: var(--navy);
+}
+.section-sub {
+  text-align: center;
+  color: var(--gray);
+  max-width: 620px;
+  margin: 0 auto 40px;
+  font-size: 1.05rem;
+}
+.gear-section,
+.announcement-section {
+  padding-top: 10px;
+  padding-bottom: 60px;
+}
+.links-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+  gap: 20px;
+}
+.link-card {
+  background: var(--light);
+  padding: 20px 16px;
+  border-radius: 12px;
+  text-align: center;
+  text-decoration: none;
+  color: var(--dark);
+  transition: transform 0.15s, box-shadow 0.15s;
+  border: 1px solid #eee;
+}
+.link-card:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 8px 20px rgba(0,0,0,0.08);
+}
+.link-card img {
+  width: 100%;
+  max-width: 300px;
+  height: 200px;
+  object-fit: contain;
+  margin-bottom: 14px;
+  mix-blend-mode: multiply;
+}
+.link-card h3 {
+  color: var(--navy);
+  margin-bottom: 6px;
+  font-size: 1.1rem;
+}
+.link-card p { color: var(--gray); font-size: 0.88rem; }
+/*.gear-section { background: #f8f9fa; }*/
+footer {
+  background: #002664;
+  color: #fff;
+  text-align: center;
+  padding: 30px 0;
+  font-size: 0.9rem;
+}
+footer a { color: #fff; text-decoration: none; }
+
+@media (max-width: 700px) {
+  .hero h1 { font-size: 2rem; }
+  .hero { padding: 60px 0 50px; }
+  section { padding: 50px 0; }
+
+  .hamburger { display: block; }
+
+  nav {
+    display: none;
+    position: absolute;
+    top: 100%;
+    left: 0;
+    right: 0;
+    background: var(--navy);
+    flex-direction: column;
+    padding: 10px 0 20px;
+    box-shadow: 0 8px 16px rgba(0,0,0,0.2);
+  }
+  nav.open {
+    display: flex;
+  }
+  nav a {
+    margin: 0;
+    padding: 14px 24px;
+    font-size: 1.05rem;
+    border-bottom: 1px solid rgba(255,255,255,0.08);
+  }
+  nav a:last-child {
+    border-bottom: none;
+  }
+
+  .search-inner {
+    flex-direction: column;
+    align-items: stretch;
+  }
+  .search-group, .search-form {
+    max-width: none;
+  }
+}
+</style>
+
+<style>
+.team-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+  gap: 28px;
+  margin-top: 20px;
+}
+.team-card {
+  background: var(--light);
+  border-radius: 16px;
+  padding: 28px 20px;
+  text-align: center;
+  border: 1px solid #eee;
+  transition: transform 0.2s, box-shadow 0.2s;
+}
+.team-card:hover {
+  transform: translateY(-6px);
+  box-shadow: 0 12px 28px rgba(0,38,100,0.12);
+}
+.silhouette {
+  width: 140px;
+  height: 180px;
+  margin: 0 auto 18px;
+  border-radius: 12px;
+  overflow: hidden;
+  background: #fff;
+}
+.silhouette img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: center top;
+}
+.team-card h3 { color: var(--navy); font-size: 1.25rem; margin-bottom: 4px; }
+.team-card .title { color: var(--red); font-weight: 600; font-size: 0.95rem; margin-bottom: 12px; }
+.team-card p { color: var(--gray); font-size: 0.92rem; line-height: 1.5; }
+
+
+/*  BEGIN EVENTS PAGE CODE */
+
+
+.timeline {
+    border-left: 3px solid #727cf5;
+    border-bottom-right-radius: 4px;
+    border-top-right-radius: 4px;
+    background: rgba(114, 124, 245, 0.09);
+    margin: 0 auto;
+    letter-spacing: 0.2px;
+    position: relative;
+    line-height: 1.4em;
+    font-size: 1.03em;
+    padding: 50px;
+    list-style: none;
+    text-align: left;
+    max-width: 70%;
+}
+
+@media (max-width: 767px) {
+    .timeline {
+        max-width: 98%;
+        padding: 25px;
+    }
+}
+
+.timeline h1 {
+    font-weight: 300;
+    font-size: 1.4em;
+}
+
+.timeline h2,
+.timeline h3 {
+    font-weight: 600;
+    font-size: 1rem;
+    margin-bottom: 10px;
+}
+
+.timeline .event {
+    border-bottom: 1px dashed #e8ebf1;
+    padding-bottom: 15px;
+    margin-bottom: 25px;
+    position: relative;
+}
+
+@media (max-width: 767px) {
+    .timeline .event {
+        padding-top: 30px;
+    }
+}
+
+.timeline .event:last-of-type {
+    padding-bottom: 0;
+    margin-bottom: 0;
+    border: none;
+}
+
+.timeline .event:before,
+.timeline .event:after {
+    position: absolute;
+    display: block;
+    top: 0;
+}
+
+.timeline .event:before {
+    left: -207px;
+    content: attr(data-date);
+    text-align: right;
+    font-weight: 100;
+    font-size: 0.9em;
+    min-width: 120px;
+}
+
+@media (max-width: 767px) {
+    .timeline .event:before {
+        left: 0px;
+        text-align: left;
+    }
+}
+
+.timeline .event:after {
+    -webkit-box-shadow: 0 0 0 3px #727cf5;
+    box-shadow: 0 0 0 3px #727cf5;
+    left: -55.8px;
+    background: #fff;
+    border-radius: 50%;
+    height: 9px;
+    width: 9px;
+    content: "";
+    top: 5px;
+}
+
+@media (max-width: 767px) {
+    .timeline .event:after {
+        left: -31.8px;
+    }
+}
+
+.rtl .timeline {
+    border-left: 0;
+    text-align: right;
+    border-bottom-right-radius: 0;
+    border-top-right-radius: 0;
+    border-bottom-left-radius: 4px;
+    border-top-left-radius: 4px;
+    border-right: 3px solid #727cf5;
+}
+
+.rtl .timeline .event::before {
+    left: 0;
+    right: -170px;
+}
+
+.rtl .timeline .event::after {
+    left: 0;
+    right: -55.8px;
+}
+
+.event-schedule-area .section-title .title-text {
+    margin-bottom: 50px;
+}
+
+.event-schedule-area .tab-area .nav-tabs {
+    border-bottom: inherit;
+}
+
+.event-schedule-area .tab-area .nav {
+    border-bottom: inherit;
+    display: -webkit-box;
+    display: -ms-flexbox;
+    display: flex;
+    -webkit-box-orient: vertical;
+    -webkit-box-direction: normal;
+    -ms-flex-direction: column;
+    flex-direction: column;
+    margin-top: 80px;
+}
+
+.event-schedule-area .tab-area .nav-item {
+    margin-bottom: 75px;
+}
+.event-schedule-area .tab-area .nav-item .nav-link {
+    text-align: center;
+    font-size: 22px;
+    color: #333;
+    font-weight: 600;
+    border-radius: inherit;
+    border: inherit;
+    padding: 0px;
+    text-transform: capitalize !important;
+}
+.event-schedule-area .tab-area .nav-item .nav-link.active {
+    color: #4125dd;
+    background-color: transparent;
+}
+
+.event-schedule-area .tab-area .tab-content .table {
+    margin-bottom: 0;
+    width: 80%;
+}
+.event-schedule-area .tab-area .tab-content .table thead td,
+.event-schedule-area .tab-area .tab-content .table thead th {
+    border-bottom-width: 1px;
+    font-size: 20px;
+    font-weight: 600;
+    color: #252525;
+}
+.event-schedule-area .tab-area .tab-content .table td,
+.event-schedule-area .tab-area .tab-content .table th {
+    border: 1px solid #b7b7b7;
+    padding-left: 30px;
+}
+.event-schedule-area .tab-area .tab-content .table tbody th .heading,
+.event-schedule-area .tab-area .tab-content .table tbody td .heading {
+    font-size: 16px;
+    text-transform: capitalize;
+    margin-bottom: 16px;
+    font-weight: 500;
+    color: #252525;
+    margin-bottom: 6px;
+}
+.event-schedule-area .tab-area .tab-content .table tbody th span,
+.event-schedule-area .tab-area .tab-content .table tbody td span {
+    color: #4125dd;
+    font-size: 18px;
+    text-transform: uppercase;
+    margin-bottom: 6px;
+    display: block;
+}
+.event-schedule-area .tab-area .tab-content .table tbody th span.date,
+.event-schedule-area .tab-area .tab-content .table tbody td span.date {
+    color: #656565;
+    font-size: 14px;
+    font-weight: 500;
+    margin-top: 15px;
+}
+.event-schedule-area .tab-area .tab-content .table tbody th p {
+    font-size: 14px;
+    margin: 0;
+    font-weight: normal;
+}
+
+.event-schedule-area-two .section-title .title-text h2 {
+    margin: 0px 0 15px;
+}
+
+.event-schedule-area-two ul.custom-tab {
+    -webkit-box-pack: center;
+    -ms-flex-pack: center;
+    justify-content: center;
+    border-bottom: 1px solid #dee2e6;
+    margin-bottom: 30px;
+}
+.event-schedule-area-two ul.custom-tab li {
+    margin-right: 70px;
+    position: relative;
+}
+.event-schedule-area-two ul.custom-tab li a {
+    color: #252525;
+    font-size: 25px;
+    line-height: 25px;
+    font-weight: 600;
+    text-transform: capitalize;
+    padding: 35px 0;
+    position: relative;
+}
+.event-schedule-area-two ul.custom-tab li a:hover:before {
+    width: 100%;
+}
+.event-schedule-area-two ul.custom-tab li a:before {
+    position: absolute;
+    left: 0;
+    bottom: 0;
+    content: "";
+    background: #4125dd;
+    width: 0;
+    height: 2px;
+    -webkit-transition: all 0.4s;
+    -o-transition: all 0.4s;
+    transition: all 0.4s;
+}
+.event-schedule-area-two ul.custom-tab li a.active {
+    color: #4125dd;
+}
+
+.event-schedule-area-two .primary-btn {
+    margin-top: 40px;
+}
+
+.event-schedule-area-two .tab-content .table {
+    -webkit-box-shadow: 0 1px 30px rgba(0, 0, 0, 0.1);
+    box-shadow: 0 1px 30px rgba(0, 0, 0, 0.1);
+    margin-bottom: 0;
+}
+.event-schedule-area-two .tab-content .table thead {
+    background-color: #007bff;
+    color: #fff;
+    font-size: 20px;
+}
+.event-schedule-area-two .tab-content .table thead tr th {
+    padding: 20px;
+    border: 0;
+}
+.event-schedule-area-two .tab-content .table tbody {
+    background: #fff;
+}
+.event-schedule-area-two .tab-content .table tbody tr.inner-box {
+    border-bottom: 1px solid #dee2e6;
+}
+.event-schedule-area-two .tab-content .table tbody tr th {
+    border: 0;
+    padding: 30px 20px;
+    vertical-align: middle;
+}
+.event-schedule-area-two .tab-content .table tbody tr th .event-date {
+    color: #252525;
+    text-align: center;
+}
+.event-schedule-area-two .tab-content .table tbody tr th .event-date span {
+    font-size: 50px;
+    line-height: 50px;
+    font-weight: normal;
+}
+.event-schedule-area-two .tab-content .table tbody tr td {
+    padding: 30px 20px;
+    vertical-align: middle;
+}
+.event-schedule-area-two .tab-content .table tbody tr td .r-no span {
+    color: #252525;
+}
+.event-schedule-area-two .tab-content .table tbody tr td .event-wrap h3 a {
+    font-size: 20px;
+    line-height: 20px;
+    color: #cf057c;
+    -webkit-transition: all 0.4s;
+    -o-transition: all 0.4s;
+    transition: all 0.4s;
+}
+.event-schedule-area-two .tab-content .table tbody tr td .event-wrap h3 a:hover {
+    color: #4125dd;
+}
+.event-schedule-area-two .tab-content .table tbody tr td .event-wrap .categories {
+    display: -webkit-inline-box;
+    display: -ms-inline-flexbox;
+    display: inline-flex;
+    margin: 10px 0;
+}
+.event-schedule-area-two .tab-content .table tbody tr td .event-wrap .categories a {
+    color: #252525;
+    font-size: 16px;
+    margin-left: 10px;
+    -webkit-transition: all 0.4s;
+    -o-transition: all 0.4s;
+    transition: all 0.4s;
+}
+.event-schedule-area-two .tab-content .table tbody tr td .event-wrap .categories a:before {
+    content: "\f07b";
+    font-family: fontawesome;
+    padding-right: 5px;
+}
+.event-schedule-area-two .tab-content .table tbody tr td .event-wrap .time span {
+    color: #252525;
+}
+.event-schedule-area-two .tab-content .table tbody tr td .event-wrap .organizers {
+    display: -webkit-inline-box;
+    display: -ms-inline-flexbox;
+    display: inline-flex;
+    margin: 10px 0;
+}
+.event-schedule-area-two .tab-content .table tbody tr td .event-wrap .organizers a {
+    color: #4125dd;
+    font-size: 16px;
+    -webkit-transition: all 0.4s;
+    -o-transition: all 0.4s;
+    transition: all 0.4s;
+}
+.event-schedule-area-two .tab-content .table tbody tr td .event-wrap .organizers a:hover {
+    color: #4125dd;
+}
+.event-schedule-area-two .tab-content .table tbody tr td .event-wrap .organizers a:before {
+    content: "\f007";
+    font-family: fontawesome;
+    padding-right: 5px;
+}
+.event-schedule-area-two .tab-content .table tbody tr td .primary-btn {
+    margin-top: 0;
+    text-align: center;
+}
+.event-schedule-area-two .tab-content .table tbody tr td .event-img img {
+    width: 100px;
+    height: 100px;
+    border-radius: 8px;
+}
+
+</style>
+
+</head>
+<body>
+
+
+
+<header>
+  <div class="container header-inner">
+  <div class="logo"><a href="/" class="logo">pool<span>shooters</span>.com</a></div>
+    <button class="hamburger" aria-label="Toggle menu">
+      <span></span>
+      <span></span>
+      <span></span>
+    </button>
+    <nav>
+      <a href="/">Home</a>
+      <a href="/start.php">Start a League</a>
+      <a href="/brackets.php">Brackets</a>
+      <a href="https://scores.playpool.io/">NAPA Play</a>
+      <a href="https://races.napaleagues.com">Race Calc</a>
+      <a href="https://poolhub.live" target="_blank">PoolHub</a>
+      <a href="https://facebook.com/napaleagues" target="_blank">Facebook</a>
+      <a href="https://loco.poolshooters.com/">LO Login</a>
+    </nav>
+  </div>
+</header>
+<section>
+  <div class="container">
+    <h2>Division Details</h2>
+    <p class="section-sub">Division ID: 13723</p>
+
+
+
+
+
+<!-- STANDINGS -->
+
+<table class="table table-bordered">
+		<tbody><tr><td valign="top" colspan="2" align="center" style="background-color:#EEEEEE !important;">	
+		
+<a href="division.php?did=13723" class="text-danger"><strong>OVERVIEW</strong></a><strong> |</strong>
+  <a href="division.php?did=13723&amp;view=leader&amp;ver=short" class="text-danger">
+    <strong>LEADER BOARD</strong>
+  </a>
+ 
+		  
+		  <strong>| <a href="division.php?did=13723&amp;view=flex" class="text-danger">FLEX POINT</a> | <a href="division.php?did=13723&amp;view=ach" class="text-danger">ACHIEVEMENTS</a> | <a href="division.php?did=13723&amp;view=hoh" class="text-danger">HALL OF HUSTLERS</a></strong></td></tr>
+<tr><td valign="top" align="right" class="col-6"><strong>Division ID:</strong></td><td valign="top" align="left" class="col-6">13723</td></tr>
+<tr><td valign="top" align="right"><strong>Division Name:</strong></td><td valign="top" align="left" class="col-6">Friday "Piazza Friday DP" No Limit LC League</td></tr>
+</tbody></table>
+
+
+
+
+
+  </div>
+</section>
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+<br><br>
+<footer>
+  <div class="container">
+    <p>© North American Poolshooters Association</p>
+    <p style="margin-top:10px;">
+      <a href="/terms.php">Terms and Conditions</a> ·
+      <a href="/privacy.php">Privacy Policy</a>
+    </p>
+  </div>
+</footer>
+
+<script>
+  const hamburger = document.querySelector('.hamburger');
+  const nav = document.querySelector('nav');
+
+  hamburger.addEventListener('click', () => {
+    nav.classList.toggle('open');
+    hamburger.classList.toggle('active');
+  });
+
+  nav.querySelectorAll('a').forEach(link => {
+    link.addEventListener('click', () => {
+      nav.classList.remove('open');
+      hamburger.classList.remove('active');
+    });
+  });
+</script>
+
+
+</body></html>
