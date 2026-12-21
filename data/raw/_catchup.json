@@ -1,5 +1,94 @@
 {
-  "updated_utc": "2026-12-20T19:06:55+00:00",
-  "run_date": "2026-12-20",
-  "divisions": {}
+  "updated_utc": "2026-12-21T22:22:06+00:00",
+  "run_date": "2026-12-21",
+  "divisions": {
+    "13077": {
+      "reason": "scrape-incomplete",
+      "since": "2026-12-21"
+    },
+    "13205": {
+      "reason": "scrape-skipped",
+      "since": "2026-12-21"
+    },
+    "13298": {
+      "reason": "scrape-skipped",
+      "since": "2026-12-21"
+    },
+    "13299": {
+      "reason": "scrape-skipped",
+      "since": "2026-12-21"
+    },
+    "13711": {
+      "reason": "scrape-skipped",
+      "since": "2026-12-21"
+    },
+    "13722": {
+      "reason": "scrape-skipped",
+      "since": "2026-12-21"
+    },
+    "13723": {
+      "reason": "scrape-skipped",
+      "since": "2026-12-21"
+    },
+    "13743": {
+      "reason": "scrape-skipped",
+      "since": "2026-12-21"
+    },
+    "13744": {
+      "reason": "scrape-skipped",
+      "since": "2026-12-21"
+    },
+    "13881": {
+      "reason": "scrape-skipped",
+      "since": "2026-12-21"
+    },
+    "13937": {
+      "reason": "scrape-skipped",
+      "since": "2026-12-21"
+    },
+    "13985": {
+      "reason": "scrape-skipped",
+      "since": "2026-12-21"
+    },
+    "13986": {
+      "reason": "scrape-skipped",
+      "since": "2026-12-21"
+    },
+    "14022": {
+      "reason": "scrape-skipped",
+      "since": "2026-12-21"
+    },
+    "14050": {
+      "reason": "scrape-skipped",
+      "since": "2026-12-21"
+    },
+    "14064": {
+      "reason": "scrape-skipped",
+      "since": "2026-12-21"
+    },
+    "14538": {
+      "reason": "scrape-skipped",
+      "since": "2026-12-21"
+    },
+    "14542": {
+      "reason": "scrape-skipped",
+      "since": "2026-12-21"
+    },
+    "14567": {
+      "reason": "scrape-skipped",
+      "since": "2026-12-21"
+    },
+    "14659": {
+      "reason": "scrape-skipped",
+      "since": "2026-12-21"
+    },
+    "14673": {
+      "reason": "scrape-skipped",
+      "since": "2026-12-21"
+    },
+    "14674": {
+      "reason": "scrape-skipped",
+      "since": "2026-12-21"
+    }
+  }
 }
