@@ -1,65 +1,29 @@
 {
-  "updated_utc": "2026-12-25T21:06:21+00:00",
+  "updated_utc": "2026-12-26T19:31:28+00:00",
   "mode": "scheduled-all",
-  "run_date": "2026-12-25",
+  "run_date": "2026-12-26",
   "due": [
-    13077,
-    14050
-  ],
-  "carryover": [
-    13077,
-    13205,
-    13298,
-    13299,
-    13711,
-    13722,
+    13744,
     13723,
     13743,
-    13744,
-    13881,
-    13937,
-    13985,
-    13986,
-    14022,
-    14050,
-    14064,
-    14538,
-    14542,
-    14567,
-    14659,
+    13722,
     14673,
     14674
   ],
+  "carryover": [],
   "backfilled": [
-    13077,
-    13205,
-    13298,
-    13299,
-    13711,
     13722,
     13723,
     13743,
     13744,
-    13881,
-    13937,
-    13985,
-    13986,
-    14022,
-    14050,
-    14064,
-    14538,
-    14542,
-    14567,
-    14659,
     14673,
     14674
   ],
   "divisions": {
     "13077": {
-      "captured": [
-        "division"
-      ],
+      "captured": [],
       "unchanged": [
+        "division",
         "flex",
         "leaderboard",
         "live_scores",
@@ -81,10 +45,9 @@
       ]
     },
     "14022": {
-      "captured": [
-        "division"
-      ],
+      "captured": [],
       "unchanged": [
+        "division",
         "flex",
         "leaderboard",
         "live_scores",
@@ -106,10 +69,9 @@
       ]
     },
     "13937": {
-      "captured": [
-        "division"
-      ],
+      "captured": [],
       "unchanged": [
+        "division",
         "flex",
         "leaderboard",
         "live_scores",
@@ -167,9 +129,10 @@
       ]
     },
     "13744": {
-      "captured": [],
+      "captured": [
+        "division"
+      ],
       "unchanged": [
-        "division",
         "flex",
         "leaderboard",
         "live_scores",
@@ -179,9 +142,10 @@
       ]
     },
     "13723": {
-      "captured": [],
+      "captured": [
+        "division"
+      ],
       "unchanged": [
-        "division",
         "flex",
         "leaderboard",
         "live_scores",
@@ -191,9 +155,10 @@
       ]
     },
     "13743": {
-      "captured": [],
+      "captured": [
+        "division"
+      ],
       "unchanged": [
-        "division",
         "flex",
         "leaderboard",
         "live_scores",
@@ -203,9 +168,10 @@
       ]
     },
     "13722": {
-      "captured": [],
+      "captured": [
+        "division"
+      ],
       "unchanged": [
-        "division",
         "flex",
         "leaderboard",
         "live_scores",
