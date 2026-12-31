@@ -1,23 +1,17 @@
 {
-  "updated_utc": "2026-12-30T23:52:25+00:00",
+  "updated_utc": "2026-12-31T21:18:50+00:00",
   "mode": "scheduled-all",
-  "run_date": "2026-12-30",
+  "run_date": "2026-12-31",
   "due": [
-    13985,
-    13986,
-    13299,
-    13298,
-    14538,
-    14567
+    14022,
+    13937,
+    14542
   ],
   "carryover": [],
   "backfilled": [
-    13298,
-    13299,
-    13985,
-    13986,
-    14538,
-    14567
+    13937,
+    14022,
+    14542
   ],
   "divisions": {
     "13077": {
@@ -33,10 +27,9 @@
       ]
     },
     "13985": {
-      "captured": [
-        "division"
-      ],
+      "captured": [],
       "unchanged": [
+        "division",
         "flex",
         "leaderboard",
         "live_scores",
@@ -46,18 +39,6 @@
       ]
     },
     "14022": {
-      "captured": [],
-      "unchanged": [
-        "division",
-        "flex",
-        "leaderboard",
-        "live_scores",
-        "roster_grid",
-        "schedule",
-        "scratch"
-      ]
-    },
-    "13986": {
       "captured": [
         "division"
       ],
@@ -70,10 +51,23 @@
         "scratch"
       ]
     },
-    "13937": {
+    "13986": {
       "captured": [],
       "unchanged": [
         "division",
+        "flex",
+        "leaderboard",
+        "live_scores",
+        "roster_grid",
+        "schedule",
+        "scratch"
+      ]
+    },
+    "13937": {
+      "captured": [
+        "division"
+      ],
+      "unchanged": [
         "flex",
         "leaderboard",
         "live_scores",
@@ -107,10 +101,9 @@
       ]
     },
     "13299": {
-      "captured": [
-        "division"
-      ],
+      "captured": [],
       "unchanged": [
+        "division",
         "flex",
         "leaderboard",
         "live_scores",
@@ -180,10 +173,9 @@
       ]
     },
     "13298": {
-      "captured": [
-        "division"
-      ],
+      "captured": [],
       "unchanged": [
+        "division",
         "flex",
         "leaderboard",
         "live_scores",
@@ -253,12 +245,13 @@
       ]
     },
     "14659": {
-      "captured": [],
+      "captured": [
+        "live_scores"
+      ],
       "unchanged": [
         "division",
         "flex",
         "leaderboard",
-        "live_scores",
         "roster_grid",
         "schedule",
         "scratch"
